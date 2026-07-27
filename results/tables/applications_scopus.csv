@@ -1,0 +1,14 @@
+application,records,within_scopus_pct
+fraud_detection,440,87.3
+audit_support,151,29.96
+financial_statement_fraud,124,24.6
+transaction_card_fraud,80,15.87
+public_sector,67,13.29
+tax_compliance,56,11.11
+forensic_accounting,38,7.54
+corruption,32,6.35
+money_laundering,28,5.56
+internal_control,21,4.17
+public_procurement,19,3.77
+forensic_auditing,12,2.38
+other_application,4,0.79

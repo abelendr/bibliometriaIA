@@ -1,0 +1,4 @@
+metric,tp,fp,fn,tn,precision,recall,f1,n
+weighted_probability_sample,960.3333359999999,0.0,0.0,4668.666664000001,1.0,1.0,1.0,5629.000000000001
+unweighted_probability_sample,10.0,0.0,0.0,30.0,1.0,1.0,1.0,40.0
+targeted_risk_audit,9.0,0.0,0.0,1.0,1.0,1.0,1.0,10.0

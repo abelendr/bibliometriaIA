@@ -1,0 +1,4 @@
+scope,records,records_pct,citations_full,full_citations_pct,robust_records,citations_robust,robust_citations_pct,robust_mean_citations,robust_median_citations,robust_mean_year_normalized_ratio,regional_overlap_records
+global,504,100.0,4191,100.0,503,3834,100.0,7.62,0.0,1.0,0
+latin_america,23,4.56,253,6.04,23,253,6.6,11.0,0.0,0.521,9
+oecd_g7,183,36.31,2397,57.19,182,2040,53.21,11.21,1.0,1.171,9

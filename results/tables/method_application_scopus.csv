@@ -1,0 +1,123 @@
+method,method_label,application,application_label,records
+machine_learning,Aprendizaje automático (general/clásico),fraud_detection,Detección y prevención de fraude,280
+deep_learning,Aprendizaje profundo,fraud_detection,Detección y prevención de fraude,155
+neural_networks,Redes neuronales,fraud_detection,Detección y prevención de fraude,141
+data_mining,Minería y analítica de datos,fraud_detection,Detección y prevención de fraude,137
+machine_learning,Aprendizaje automático (general/clásico),audit_support,Apoyo y automatización de auditoría,87
+machine_learning,Aprendizaje automático (general/clásico),financial_statement_fraud,Fraude en estados financieros,87
+anomaly_detection,Detección de anomalías,fraud_detection,Detección y prevención de fraude,72
+explainable_ai,IA explicable e interpretable,fraud_detection,Detección y prevención de fraude,69
+machine_learning,Aprendizaje automático (general/clásico),transaction_card_fraud,Fraude transaccional y de tarjetas,64
+blockchain,Blockchain y registros distribuidos,fraud_detection,Detección y prevención de fraude,57
+data_mining,Minería y analítica de datos,audit_support,Apoyo y automatización de auditoría,50
+graph_methods,Métodos de grafos y redes,fraud_detection,Detección y prevención de fraude,49
+data_mining,Minería y analítica de datos,financial_statement_fraud,Fraude en estados financieros,47
+deep_learning,Aprendizaje profundo,financial_statement_fraud,Fraude en estados financieros,43
+deep_learning,Aprendizaje profundo,audit_support,Apoyo y automatización de auditoría,42
+deep_learning,Aprendizaje profundo,transaction_card_fraud,Fraude transaccional y de tarjetas,40
+natural_language_processing,Procesamiento de lenguaje natural,fraud_detection,Detección y prevención de fraude,38
+neural_networks,Redes neuronales,transaction_card_fraud,Fraude transaccional y de tarjetas,37
+neural_networks,Redes neuronales,financial_statement_fraud,Fraude en estados financieros,36
+machine_learning,Aprendizaje automático (general/clásico),public_sector,Sector público y supervisión estatal,35
+machine_learning,Aprendizaje automático (general/clásico),tax_compliance,Tributación y fiscalización,35
+neural_networks,Redes neuronales,audit_support,Apoyo y automatización de auditoría,33
+anomaly_detection,Detección de anomalías,audit_support,Apoyo y automatización de auditoría,31
+explainable_ai,IA explicable e interpretable,audit_support,Apoyo y automatización de auditoría,31
+data_mining,Minería y analítica de datos,public_sector,Sector público y supervisión estatal,30
+data_mining,Minería y analítica de datos,tax_compliance,Tributación y fiscalización,25
+explainable_ai,IA explicable e interpretable,transaction_card_fraud,Fraude transaccional y de tarjetas,23
+data_mining,Minería y analítica de datos,transaction_card_fraud,Fraude transaccional y de tarjetas,23
+other_ai_method,Otro método de IA,fraud_detection,Detección y prevención de fraude,22
+blockchain,Blockchain y registros distribuidos,audit_support,Apoyo y automatización de auditoría,19
+natural_language_processing,Procesamiento de lenguaje natural,financial_statement_fraud,Fraude en estados financieros,18
+deep_learning,Aprendizaje profundo,money_laundering,Lavado de activos,18
+neural_networks,Redes neuronales,tax_compliance,Tributación y fiscalización,18
+natural_language_processing,Procesamiento de lenguaje natural,audit_support,Apoyo y automatización de auditoría,17
+machine_learning,Aprendizaje automático (general/clásico),corruption,Corrupción y colusión,16
+blockchain,Blockchain y registros distribuidos,money_laundering,Lavado de activos,16
+machine_learning,Aprendizaje automático (general/clásico),money_laundering,Lavado de activos,16
+anomaly_detection,Detección de anomalías,tax_compliance,Tributación y fiscalización,15
+blockchain,Blockchain y registros distribuidos,forensic_accounting,Contabilidad forense,15
+other_ai_method,Otro método de IA,audit_support,Apoyo y automatización de auditoría,14
+neural_networks,Redes neuronales,public_sector,Sector público y supervisión estatal,14
+anomaly_detection,Detección de anomalías,public_sector,Sector público y supervisión estatal,13
+data_mining,Minería y analítica de datos,forensic_accounting,Contabilidad forense,13
+explainable_ai,IA explicable e interpretable,financial_statement_fraud,Fraude en estados financieros,13
+machine_learning,Aprendizaje automático (general/clásico),forensic_accounting,Contabilidad forense,12
+deep_learning,Aprendizaje profundo,public_sector,Sector público y supervisión estatal,12
+anomaly_detection,Detección de anomalías,financial_statement_fraud,Fraude en estados financieros,12
+anomaly_detection,Detección de anomalías,transaction_card_fraud,Fraude transaccional y de tarjetas,12
+neural_networks,Redes neuronales,money_laundering,Lavado de activos,11
+other_ai_method,Otro método de IA,forensic_accounting,Contabilidad forense,10
+graph_methods,Métodos de grafos y redes,money_laundering,Lavado de activos,10
+graph_methods,Métodos de grafos y redes,financial_statement_fraud,Fraude en estados financieros,10
+graph_methods,Métodos de grafos y redes,audit_support,Apoyo y automatización de auditoría,9
+data_mining,Minería y analítica de datos,corruption,Corrupción y colusión,9
+deep_learning,Aprendizaje profundo,tax_compliance,Tributación y fiscalización,9
+graph_methods,Métodos de grafos y redes,transaction_card_fraud,Fraude transaccional y de tarjetas,9
+data_mining,Minería y analítica de datos,internal_control,Control interno y aseguramiento,8
+blockchain,Blockchain y registros distribuidos,public_sector,Sector público y supervisión estatal,8
+data_mining,Minería y analítica de datos,public_procurement,Contratación pública,8
+machine_learning,Aprendizaje automático (general/clásico),internal_control,Control interno y aseguramiento,8
+explainable_ai,IA explicable e interpretable,public_sector,Sector público y supervisión estatal,7
+blockchain,Blockchain y registros distribuidos,tax_compliance,Tributación y fiscalización,7
+explainable_ai,IA explicable e interpretable,corruption,Corrupción y colusión,6
+neural_networks,Redes neuronales,corruption,Corrupción y colusión,6
+natural_language_processing,Procesamiento de lenguaje natural,public_sector,Sector público y supervisión estatal,6
+blockchain,Blockchain y registros distribuidos,transaction_card_fraud,Fraude transaccional y de tarjetas,6
+anomaly_detection,Detección de anomalías,forensic_accounting,Contabilidad forense,5
+deep_learning,Aprendizaje profundo,corruption,Corrupción y colusión,5
+machine_learning,Aprendizaje automático (general/clásico),forensic_auditing,Auditoría forense explícita,5
+blockchain,Blockchain y registros distribuidos,financial_statement_fraud,Fraude en estados financieros,5
+blockchain,Blockchain y registros distribuidos,corruption,Corrupción y colusión,5
+other_ai_method,Otro método de IA,internal_control,Control interno y aseguramiento,5
+anomaly_detection,Detección de anomalías,forensic_auditing,Auditoría forense explícita,5
+anomaly_detection,Detección de anomalías,money_laundering,Lavado de activos,5
+deep_learning,Aprendizaje profundo,internal_control,Control interno y aseguramiento,5
+natural_language_processing,Procesamiento de lenguaje natural,corruption,Corrupción y colusión,5
+explainable_ai,IA explicable e interpretable,public_procurement,Contratación pública,4
+anomaly_detection,Detección de anomalías,internal_control,Control interno y aseguramiento,4
+graph_methods,Métodos de grafos y redes,corruption,Corrupción y colusión,4
+natural_language_processing,Procesamiento de lenguaje natural,public_procurement,Contratación pública,4
+explainable_ai,IA explicable e interpretable,tax_compliance,Tributación y fiscalización,4
+machine_learning,Aprendizaje automático (general/clásico),public_procurement,Contratación pública,4
+graph_methods,Métodos de grafos y redes,public_procurement,Contratación pública,4
+graph_methods,Métodos de grafos y redes,public_sector,Sector público y supervisión estatal,4
+neural_networks,Redes neuronales,internal_control,Control interno y aseguramiento,4
+deep_learning,Aprendizaje profundo,public_procurement,Contratación pública,3
+anomaly_detection,Detección de anomalías,corruption,Corrupción y colusión,3
+anomaly_detection,Detección de anomalías,public_procurement,Contratación pública,3
+graph_methods,Métodos de grafos y redes,tax_compliance,Tributación y fiscalización,3
+deep_learning,Aprendizaje profundo,forensic_accounting,Contabilidad forense,3
+deep_learning,Aprendizaje profundo,forensic_auditing,Auditoría forense explícita,3
+natural_language_processing,Procesamiento de lenguaje natural,forensic_accounting,Contabilidad forense,3
+natural_language_processing,Procesamiento de lenguaje natural,tax_compliance,Tributación y fiscalización,3
+data_mining,Minería y analítica de datos,forensic_auditing,Auditoría forense explícita,3
+other_ai_method,Otro método de IA,forensic_auditing,Auditoría forense explícita,3
+neural_networks,Redes neuronales,other_application,Otra aplicación,3
+other_ai_method,Otro método de IA,public_sector,Sector público y supervisión estatal,3
+explainable_ai,IA explicable e interpretable,money_laundering,Lavado de activos,3
+explainable_ai,IA explicable e interpretable,internal_control,Control interno y aseguramiento,3
+other_ai_method,Otro método de IA,public_procurement,Contratación pública,3
+blockchain,Blockchain y registros distribuidos,internal_control,Control interno y aseguramiento,2
+blockchain,Blockchain y registros distribuidos,public_procurement,Contratación pública,2
+natural_language_processing,Procesamiento de lenguaje natural,internal_control,Control interno y aseguramiento,2
+neural_networks,Redes neuronales,forensic_auditing,Auditoría forense explícita,2
+other_ai_method,Otro método de IA,financial_statement_fraud,Fraude en estados financieros,2
+neural_networks,Redes neuronales,forensic_accounting,Contabilidad forense,2
+data_mining,Minería y analítica de datos,money_laundering,Lavado de activos,2
+other_ai_method,Otro método de IA,tax_compliance,Tributación y fiscalización,2
+natural_language_processing,Procesamiento de lenguaje natural,transaction_card_fraud,Fraude transaccional y de tarjetas,2
+deep_learning,Aprendizaje profundo,other_application,Otra aplicación,2
+neural_networks,Redes neuronales,public_procurement,Contratación pública,2
+other_ai_method,Otro método de IA,corruption,Corrupción y colusión,2
+blockchain,Blockchain y registros distribuidos,forensic_auditing,Auditoría forense explícita,1
+explainable_ai,IA explicable e interpretable,forensic_auditing,Auditoría forense explícita,1
+other_ai_method,Otro método de IA,other_application,Otra aplicación,1
+natural_language_processing,Procesamiento de lenguaje natural,forensic_auditing,Auditoría forense explícita,1
+natural_language_processing,Procesamiento de lenguaje natural,money_laundering,Lavado de activos,1
+graph_methods,Métodos de grafos y redes,forensic_accounting,Contabilidad forense,1
+anomaly_detection,Detección de anomalías,other_application,Otra aplicación,1
+blockchain,Blockchain y registros distribuidos,other_application,Otra aplicación,1
+other_ai_method,Otro método de IA,transaction_card_fraud,Fraude transaccional y de tarjetas,1
+other_ai_method,Otro método de IA,money_laundering,Lavado de activos,1

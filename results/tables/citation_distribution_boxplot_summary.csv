@@ -1,0 +1,2 @@
+records,q1,median,q3,iqr,tukey_upper_fence,records_above_tukey_upper_fence,maximum_citations,second_highest_citations,third_highest_citations,fourth_highest_citations,fifth_highest_citations
+504,0.0,0.0,5.0,5.0,12.5,72,357.0,293.0,199.0,163.0,142.0

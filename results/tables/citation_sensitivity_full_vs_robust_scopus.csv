@@ -1,0 +1,7 @@
+analysis,scope,records,total_citations,mean_citations,median_citations
+all_scopus,global,504,4191,8.32,0.0
+all_scopus,latin_america,23,253,11.0,0.0
+all_scopus,oecd_g7,183,2397,13.1,1.0
+without_top_cited,global,503,3834,7.62,0.0
+without_top_cited,latin_america,23,253,11.0,0.0
+without_top_cited,oecd_g7,182,2040,11.21,1.0

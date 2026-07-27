@@ -1,0 +1,16 @@
+scenario,removed_top_n,scope,records,total_citations,citations_removed_from_scope,full_citations_removed_pct,citation_share_pct,mean_citations,median_citations,mean_year_normalized_ratio,mean_year_document_type_normalized_ratio,maximum_remaining_citations
+all_records,0,global,504,4191,0,0.0,100.0,8.32,0.0,1.0,0.984,357
+all_records,0,latin_america,23,253,0,0.0,6.04,11.0,0.0,0.521,0.341,357
+all_records,0,oecd_g7,183,2397,0,0.0,57.19,13.1,1.0,1.182,1.262,357
+without_top_1,1,global,503,3834,357,8.52,100.0,7.62,0.0,1.0,0.984,293
+without_top_1,1,latin_america,23,253,0,8.52,6.6,11.0,0.0,0.521,0.341,293
+without_top_1,1,oecd_g7,182,2040,357,8.52,53.21,11.21,1.0,1.171,1.258,293
+without_top_2,2,global,502,3541,650,15.51,100.0,7.05,0.0,1.0,0.984,199
+without_top_2,2,latin_america,23,253,0,15.51,7.14,11.0,0.0,0.523,0.341,199
+without_top_2,2,oecd_g7,181,1747,650,15.51,49.34,9.65,1.0,1.166,1.258,199
+without_top_3,3,global,501,3342,849,20.26,100.0,6.67,0.0,1.0,0.984,163
+without_top_3,3,latin_america,23,253,0,20.26,7.57,11.0,0.0,0.527,0.341,163
+without_top_3,3,oecd_g7,180,1548,849,20.26,46.32,8.6,1.0,1.153,1.255,163
+without_top_5,5,global,499,3037,1154,27.54,100.0,6.09,0.0,1.0,0.984,103
+without_top_5,5,latin_america,23,253,0,27.54,8.33,11.0,0.0,0.549,0.341,103
+without_top_5,5,oecd_g7,179,1385,1012,27.54,45.6,7.74,1.0,1.15,1.257,103

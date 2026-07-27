@@ -1,0 +1,189 @@
+country_a_code,country_b_code,country_a,country_b,pair,records
+CN,US,China,Estados Unidos,China / Estados Unidos,14
+IN,US,India,Estados Unidos,India / Estados Unidos,13
+GB,US,Reino Unido,Estados Unidos,Reino Unido / Estados Unidos,11
+CN,GB,China,Reino Unido,China / Reino Unido,7
+JO,SA,Jordania,Arabia Saudita,Jordania / Arabia Saudita,4
+GB,IN,Reino Unido,India,Reino Unido / India,4
+GB,SA,Reino Unido,Arabia Saudita,Reino Unido / Arabia Saudita,4
+BD,US,Bangladés,Estados Unidos,Bangladés / Estados Unidos,3
+IN,ZA,India,Sudáfrica,India / Sudáfrica,3
+BR,US,Brasil,Estados Unidos,Brasil / Estados Unidos,3
+IN,IQ,India,Iraq,India / Iraq,3
+EG,SA,Egipto,Arabia Saudita,Egipto / Arabia Saudita,3
+AE,IN,Emiratos Árabes Unidos,India,Emiratos Árabes Unidos / India,3
+AE,GB,Emiratos Árabes Unidos,Reino Unido,Emiratos Árabes Unidos / Reino Unido,3
+AU,ID,Australia,Indonesia,Australia / Indonesia,2
+CZ,SK,Chequia,Eslovaquia,Chequia / Eslovaquia,2
+BH,US,Baréin,Estados Unidos,Baréin / Estados Unidos,2
+AU,CN,Australia,China,Australia / China,2
+CN,IN,China,India,China / India,2
+FR,LB,Francia,Líbano,Francia / Líbano,2
+ID,IQ,Indonesia,Iraq,Indonesia / Iraq,2
+PK,SA,Pakistán,Arabia Saudita,Pakistán / Arabia Saudita,2
+PL,UA,Polonia,Ucrania,Polonia / Ucrania,2
+CA,US,Canadá,Estados Unidos,Canadá / Estados Unidos,2
+OM,SA,Omán,Arabia Saudita,Omán / Arabia Saudita,2
+IQ,JO,Iraq,Jordania,Iraq / Jordania,2
+IN,RU,India,Rusia,India / Rusia,2
+RU,US,Rusia,Estados Unidos,Rusia / Estados Unidos,2
+AE,EG,Emiratos Árabes Unidos,Egipto,Emiratos Árabes Unidos / Egipto,2
+AE,SA,Emiratos Árabes Unidos,Arabia Saudita,Emiratos Árabes Unidos / Arabia Saudita,2
+FR,RW,Francia,Ruanda,Francia / Ruanda,2
+FR,US,Francia,Estados Unidos,Francia / Estados Unidos,2
+RW,US,Ruanda,Estados Unidos,Ruanda / Estados Unidos,2
+IN,SA,India,Arabia Saudita,India / Arabia Saudita,2
+SA,US,Arabia Saudita,Estados Unidos,Arabia Saudita / Estados Unidos,2
+RU,SA,Rusia,Arabia Saudita,Rusia / Arabia Saudita,2
+IN,NP,India,Nepal,India / Nepal,2
+AE,CN,Emiratos Árabes Unidos,China,Emiratos Árabes Unidos / China,2
+AE,US,Emiratos Árabes Unidos,Estados Unidos,Emiratos Árabes Unidos / Estados Unidos,2
+AU,CA,Australia,Canadá,Australia / Canadá,1
+AU,MK,Australia,Macedonia del Norte,Australia / Macedonia del Norte,1
+ID,MK,Indonesia,Macedonia del Norte,Indonesia / Macedonia del Norte,1
+CY,IN,Chipre,India,Chipre / India,1
+CY,US,Chipre,Estados Unidos,Chipre / Estados Unidos,1
+EG,GB,Egipto,Reino Unido,Egipto / Reino Unido,1
+EG,HK,Egipto,Hong Kong,Egipto / Hong Kong,1
+EG,LT,Egipto,Lituania,Egipto / Lituania,1
+GB,HK,Reino Unido,Hong Kong,Reino Unido / Hong Kong,1
+GB,LT,Reino Unido,Lituania,Reino Unido / Lituania,1
+HK,LT,Hong Kong,Lituania,Hong Kong / Lituania,1
+AT,ID,Austria,Indonesia,Austria / Indonesia,1
+AT,JP,Austria,Japón,Austria / Japón,1
+ID,JP,Indonesia,Japón,Indonesia / Japón,1
+BW,IN,Botsuana,India,Botsuana / India,1
+BW,US,Botsuana,Estados Unidos,Botsuana / Estados Unidos,1
+IN,IT,India,Italia,India / Italia,1
+ID,US,Indonesia,Estados Unidos,Indonesia / Estados Unidos,1
+IQ,US,Iraq,Estados Unidos,Iraq / Estados Unidos,1
+BD,LV,Bangladés,Letonia,Bangladés / Letonia,1
+MA,US,Marruecos,Estados Unidos,Marruecos / Estados Unidos,1
+AE,YE,Emiratos Árabes Unidos,Yemen,Emiratos Árabes Unidos / Yemen,1
+BR,CO,Brasil,Colombia,Brasil / Colombia,1
+CO,US,Colombia,Estados Unidos,Colombia / Estados Unidos,1
+IN,PT,India,Portugal,India / Portugal,1
+AU,EG,Australia,Egipto,Australia / Egipto,1
+AU,OM,Australia,Omán,Australia / Omán,1
+CN,EG,China,Egipto,China / Egipto,1
+CN,OM,China,Omán,China / Omán,1
+EG,OM,Egipto,Omán,Egipto / Omán,1
+EE,LT,Estonia,Lituania,Estonia / Lituania,1
+EE,LV,Estonia,Letonia,Estonia / Letonia,1
+LT,LV,Lituania,Letonia,Lituania / Letonia,1
+KR,PK,Corea del Sur,Pakistán,Corea del Sur / Pakistán,1
+KR,SA,Corea del Sur,Arabia Saudita,Corea del Sur / Arabia Saudita,1
+ID,TW,Indonesia,Taiwán,Indonesia / Taiwán,1
+CA,PE,Canadá,Perú,Canadá / Perú,1
+PL,US,Polonia,Estados Unidos,Polonia / Estados Unidos,1
+UA,US,Ucrania,Estados Unidos,Ucrania / Estados Unidos,1
+GB,JO,Reino Unido,Jordania,Reino Unido / Jordania,1
+CA,IN,Canadá,India,Canadá / India,1
+IN,JO,India,Jordania,India / Jordania,1
+IN,SD,India,Sudán,India / Sudán,1
+IQ,SD,Iraq,Sudán,Iraq / Sudán,1
+IN,UZ,India,Uzbekistán,India / Uzbekistán,1
+IQ,UZ,Iraq,Uzbekistán,Iraq / Uzbekistán,1
+BH,IN,Baréin,India,Baréin / India,1
+ID,IN,Indonesia,India,Indonesia / India,1
+CN,SK,China,Eslovaquia,China / Eslovaquia,1
+GB,SK,Reino Unido,Eslovaquia,Reino Unido / Eslovaquia,1
+IN,SK,India,Eslovaquia,India / Eslovaquia,1
+SK,US,Eslovaquia,Estados Unidos,Eslovaquia / Estados Unidos,1
+GR,SE,Grecia,Suecia,Grecia / Suecia,1
+BH,JO,Baréin,Jordania,Baréin / Jordania,1
+BH,SA,Baréin,Arabia Saudita,Baréin / Arabia Saudita,1
+CN,PK,China,Pakistán,China / Pakistán,1
+GB,MO,Reino Unido,Macao,Reino Unido / Macao,1
+AE,FR,Emiratos Árabes Unidos,Francia,Emiratos Árabes Unidos / Francia,1
+AE,LB,Emiratos Árabes Unidos,Líbano,Emiratos Árabes Unidos / Líbano,1
+EG,FR,Egipto,Francia,Egipto / Francia,1
+EG,JO,Egipto,Jordania,Egipto / Jordania,1
+EG,PS,Egipto,Palestina,Egipto / Palestina,1
+FR,JO,Francia,Jordania,Francia / Jordania,1
+FR,PS,Francia,Palestina,Francia / Palestina,1
+FR,SA,Francia,Arabia Saudita,Francia / Arabia Saudita,1
+JO,PS,Jordania,Palestina,Jordania / Palestina,1
+PS,SA,Palestina,Arabia Saudita,Palestina / Arabia Saudita,1
+BD,MY,Bangladés,Malasia,Bangladés / Malasia,1
+HU,JO,Hungría,Jordania,Hungría / Jordania,1
+HU,SA,Hungría,Arabia Saudita,Hungría / Arabia Saudita,1
+CY,IR,Chipre,Irán,Chipre / Irán,1
+AE,LV,Emiratos Árabes Unidos,Letonia,Emiratos Árabes Unidos / Letonia,1
+EG,LV,Egipto,Letonia,Egipto / Letonia,1
+LV,SA,Letonia,Arabia Saudita,Letonia / Arabia Saudita,1
+DE,FR,Alemania,Francia,Alemania / Francia,1
+CN,TW,China,Taiwán,China / Taiwán,1
+CN,TH,China,Tailandia,China / Tailandia,1
+TH,US,Tailandia,Estados Unidos,Tailandia / Estados Unidos,1
+DK,FI,Dinamarca,Finlandia,Dinamarca / Finlandia,1
+DK,IL,Dinamarca,Israel,Dinamarca / Israel,1
+FI,IL,Finlandia,Israel,Finlandia / Israel,1
+CN,SG,China,Singapur,China / Singapur,1
+SG,US,Singapur,Estados Unidos,Singapur / Estados Unidos,1
+BR,CA,Brasil,Canadá,Brasil / Canadá,1
+HR,SI,Croacia,Eslovenia,Croacia / Eslovenia,1
+IN,MY,India,Malasia,India / Malasia,1
+IN,SE,India,Suecia,India / Suecia,1
+MY,SE,Malasia,Suecia,Malasia / Suecia,1
+AU,ZA,Australia,Sudáfrica,Australia / Sudáfrica,1
+GB,GR,Reino Unido,Grecia,Reino Unido / Grecia,1
+DE,DK,Alemania,Dinamarca,Alemania / Dinamarca,1
+DE,US,Alemania,Estados Unidos,Alemania / Estados Unidos,1
+DK,US,Dinamarca,Estados Unidos,Dinamarca / Estados Unidos,1
+CZ,PT,Chequia,Portugal,Chequia / Portugal,1
+BR,ES,Brasil,España,Brasil / España,1
+AZ,IR,Azerbaiyán,Irán,Azerbaiyán / Irán,1
+AZ,IT,Azerbaiyán,Italia,Azerbaiyán / Italia,1
+AZ,OM,Azerbaiyán,Omán,Azerbaiyán / Omán,1
+AZ,TW,Azerbaiyán,Taiwán,Azerbaiyán / Taiwán,1
+IR,IT,Irán,Italia,Irán / Italia,1
+IR,OM,Irán,Omán,Irán / Omán,1
+IR,TW,Irán,Taiwán,Irán / Taiwán,1
+IT,OM,Italia,Omán,Italia / Omán,1
+IT,TW,Italia,Taiwán,Italia / Taiwán,1
+OM,TW,Omán,Taiwán,Omán / Taiwán,1
+GB,SS,Reino Unido,Sudán del Sur,Reino Unido / Sudán del Sur,1
+IN,SS,India,Sudán del Sur,India / Sudán del Sur,1
+SA,SS,Arabia Saudita,Sudán del Sur,Arabia Saudita / Sudán del Sur,1
+SS,US,Sudán del Sur,Estados Unidos,Sudán del Sur / Estados Unidos,1
+IN,OM,India,Omán,India / Omán,1
+OM,RU,Omán,Rusia,Omán / Rusia,1
+OM,US,Omán,Estados Unidos,Omán / Estados Unidos,1
+JP,NG,Japón,Nigeria,Japón / Nigeria,1
+EG,IQ,Egipto,Iraq,Egipto / Iraq,1
+AE,IQ,Emiratos Árabes Unidos,Iraq,Emiratos Árabes Unidos / Iraq,1
+AE,JO,Emiratos Árabes Unidos,Jordania,Emiratos Árabes Unidos / Jordania,1
+AE,KZ,Emiratos Árabes Unidos,Kazajistán,Emiratos Árabes Unidos / Kazajistán,1
+IQ,KZ,Iraq,Kazajistán,Iraq / Kazajistán,1
+JO,KZ,Jordania,Kazajistán,Jordania / Kazajistán,1
+BR,FR,Brasil,Francia,Brasil / Francia,1
+BR,PT,Brasil,Portugal,Brasil / Portugal,1
+FR,PT,Francia,Portugal,Francia / Portugal,1
+ID,MY,Indonesia,Malasia,Indonesia / Malasia,1
+FR,IN,Francia,India,Francia / India,1
+IQ,IR,Iraq,Irán,Iraq / Irán,1
+GB,TW,Reino Unido,Taiwán,Reino Unido / Taiwán,1
+GH,ZA,Ghana,Sudáfrica,Ghana / Sudáfrica,1
+NP,US,Nepal,Estados Unidos,Nepal / Estados Unidos,1
+KZ,UA,Kazajistán,Ucrania,Kazajistán / Ucrania,1
+GB,PL,Reino Unido,Polonia,Reino Unido / Polonia,1
+GB,UA,Reino Unido,Ucrania,Reino Unido / Ucrania,1
+CO,GB,Colombia,Reino Unido,Colombia / Reino Unido,1
+GB,PK,Reino Unido,Pakistán,Reino Unido / Pakistán,1
+BG,PT,Bulgaria,Portugal,Bulgaria / Portugal,1
+BR,GB,Brasil,Reino Unido,Brasil / Reino Unido,1
+NL,US,Países Bajos,Estados Unidos,Países Bajos / Estados Unidos,1
+DE,GB,Alemania,Reino Unido,Alemania / Reino Unido,1
+IN,PK,India,Pakistán,India / Pakistán,1
+CH,ID,Suiza,Indonesia,Suiza / Indonesia,1
+PK,RU,Pakistán,Rusia,Pakistán / Rusia,1
+AE,AT,Emiratos Árabes Unidos,Austria,Emiratos Árabes Unidos / Austria,1
+AE,AU,Emiratos Árabes Unidos,Australia,Emiratos Árabes Unidos / Australia,1
+AE,KR,Emiratos Árabes Unidos,Corea del Sur,Emiratos Árabes Unidos / Corea del Sur,1
+AT,AU,Austria,Australia,Austria / Australia,1
+AT,IN,Austria,India,Austria / India,1
+AT,KR,Austria,Corea del Sur,Austria / Corea del Sur,1
+AU,IN,Australia,India,Australia / India,1
+AU,KR,Australia,Corea del Sur,Australia / Corea del Sur,1
+IN,KR,India,Corea del Sur,India / Corea del Sur,1

@@ -1,0 +1,257 @@
+{
+  "validation_round": 2,
+  "independent_holdout": true,
+  "eligibility": {
+    "tp": 1026.0,
+    "fp": 0.0,
+    "fn": 952.0,
+    "tn": 4778.0,
+    "precision": 1.0,
+    "recall": 0.5187,
+    "f1": 0.6831,
+    "n": 6756.0
+  },
+  "eligibility_weighted_probability_sample": {
+    "tp": 1026.0,
+    "fp": 0.0,
+    "fn": 952.0,
+    "tn": 4778.0,
+    "precision": 1.0,
+    "recall": 0.5187,
+    "f1": 0.6831,
+    "n": 6756.0
+  },
+  "eligibility_unweighted_probability_sample": {
+    "tp": 9.0,
+    "fp": 0.0,
+    "fn": 2.0,
+    "tn": 13.0,
+    "precision": 1.0,
+    "recall": 0.8182,
+    "f1": 0.9,
+    "n": 24.0
+  },
+  "targeted_risk_audit": {
+    "tp": 6.0,
+    "fp": 0.0,
+    "fn": 0.0,
+    "tn": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "n": 6.0
+  },
+  "completed": 30,
+  "total": 30,
+  "manual_eligibility_counts": {
+    "include": 17,
+    "exclude": 13
+  },
+  "manual_exclusion_reason_counts": {
+    "no_ai_anchor": 3,
+    "no_accounting_anchor": 4,
+    "ineligible_type": 2,
+    "pure_cyber": 4
+  },
+  "probability_sample_completed": 24,
+  "targeted_audit_completed": 6,
+  "single_reviewer": true,
+  "eligibility_disagreement_review_ids": [
+    "R2V023",
+    "R2V012"
+  ],
+  "methods": {
+    "n_manual_includes": 17,
+    "exact_match_n": 5,
+    "exact_match_pct": 29.4,
+    "mean_jaccard": 0.5686,
+    "per_label": {
+      "machine_learning": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.7
+      },
+      "deep_learning": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.6
+      },
+      "natural_language_processing": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "data_mining": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75
+      },
+      "neural_networks": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5
+      },
+      "anomaly_detection": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.3333
+      },
+      "graph_methods": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.6667
+      },
+      "blockchain": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "explainable_ai": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.25
+      },
+      "other_ai_method": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.5,
+        "recall": 0.4
+      }
+    }
+  },
+  "applications": {
+    "n_manual_includes": 17,
+    "exact_match_n": 6,
+    "exact_match_pct": 35.3,
+    "mean_jaccard": 0.6265,
+    "per_label": {
+      "financial_statement_fraud": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.6667
+      },
+      "fraud_detection": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.6667
+      },
+      "forensic_accounting": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.8
+      },
+      "forensic_auditing": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.1429
+      },
+      "corruption": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "money_laundering": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "internal_control": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.5
+      },
+      "tax_compliance": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "public_sector": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.5
+      },
+      "public_procurement": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "transaction_card_fraud": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "other_application": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0
+      }
+    }
+  },
+  "latin_affiliation": {
+    "n": 30,
+    "agreements": 28,
+    "agreement_pct": 93.3,
+    "disagreement_review_ids": [
+      "R2V020",
+      "R2V004"
+    ]
+  },
+  "latin_context": {
+    "n": 30,
+    "agreements": 28,
+    "agreement_pct": 93.3,
+    "disagreement_review_ids": [
+      "R2V010",
+      "R2V014"
+    ]
+  },
+  "matching": {
+    "n": 30,
+    "agreements": 30,
+    "agreement_pct": 100.0
+  },
+  "note": "Targeted-risk rows are excluded from aggregate screening metrics. Weighted recall is prevalence-sensitive because random strata have unequal sampling weights; weighted and unweighted estimates are reported together."
+}

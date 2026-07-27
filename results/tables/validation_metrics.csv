@@ -1,0 +1,4 @@
+metric,tp,fp,fn,tn,precision,recall,f1,n
+eligibility_weighted_probability_sample,1026.0,0.0,952.0,4778.0,1.0,0.5187,0.6831,6756.0
+eligibility_unweighted_probability_sample,9.0,0.0,2.0,13.0,1.0,0.8182,0.9,24.0
+targeted_risk_audit,6.0,0.0,0.0,0.0,1.0,1.0,1.0,6.0

@@ -1,0 +1,39 @@
+method,method_label,region_group,region_label,records,within_region_pct
+machine_learning,Aprendizaje automático (general/clásico),other,Otros países,181,62.2
+machine_learning,Aprendizaje automático (general/clásico),oecd_g7,OCDE/G7,102,58.62
+deep_learning,Aprendizaje profundo,other,Otros países,98,33.68
+neural_networks,Redes neuronales,other,Otros países,96,32.99
+data_mining,Minería y analítica de datos,other,Otros países,87,29.9
+deep_learning,Aprendizaje profundo,oecd_g7,OCDE/G7,62,35.63
+neural_networks,Redes neuronales,oecd_g7,OCDE/G7,49,28.16
+data_mining,Minería y analítica de datos,oecd_g7,OCDE/G7,47,27.01
+anomaly_detection,Detección de anomalías,other,Otros países,45,15.46
+blockchain,Blockchain y registros distribuidos,other,Otros países,43,14.78
+explainable_ai,IA explicable e interpretable,other,Otros países,42,14.43
+graph_methods,Métodos de grafos y redes,other,Otros países,35,12.03
+explainable_ai,IA explicable e interpretable,oecd_g7,OCDE/G7,30,17.24
+blockchain,Blockchain y registros distribuidos,oecd_g7,OCDE/G7,26,14.94
+other_ai_method,Otro método de IA,other,Otros países,25,8.59
+anomaly_detection,Detección de anomalías,oecd_g7,OCDE/G7,24,13.79
+natural_language_processing,Procesamiento de lenguaje natural,oecd_g7,OCDE/G7,19,10.92
+natural_language_processing,Procesamiento de lenguaje natural,other,Otros países,19,6.53
+graph_methods,Métodos de grafos y redes,oecd_g7,OCDE/G7,18,10.34
+machine_learning,Aprendizaje automático (general/clásico),latin_america,América Latina,10,43.48
+data_mining,Minería y analítica de datos,latin_america,América Latina,10,43.48
+machine_learning,Aprendizaje automático (general/clásico),not_determined,No determinada,8,50.0
+deep_learning,Aprendizaje profundo,latin_america,América Latina,8,34.78
+other_ai_method,Otro método de IA,oecd_g7,OCDE/G7,8,4.6
+neural_networks,Redes neuronales,latin_america,América Latina,6,26.09
+anomaly_detection,Detección de anomalías,latin_america,América Latina,5,21.74
+natural_language_processing,Procesamiento de lenguaje natural,latin_america,América Latina,5,21.74
+anomaly_detection,Detección de anomalías,not_determined,No determinada,4,25.0
+data_mining,Minería y analítica de datos,not_determined,No determinada,3,18.75
+explainable_ai,IA explicable e interpretable,not_determined,No determinada,3,18.75
+graph_methods,Métodos de grafos y redes,latin_america,América Latina,3,13.04
+other_ai_method,Otro método de IA,latin_america,América Latina,3,13.04
+blockchain,Blockchain y registros distribuidos,not_determined,No determinada,3,18.75
+blockchain,Blockchain y registros distribuidos,latin_america,América Latina,2,8.7
+deep_learning,Aprendizaje profundo,not_determined,No determinada,2,12.5
+neural_networks,Redes neuronales,not_determined,No determinada,2,12.5
+other_ai_method,Otro método de IA,not_determined,No determinada,2,12.5
+explainable_ai,IA explicable e interpretable,latin_america,América Latina,1,4.35

@@ -1,0 +1,5 @@
+query_index,query_name,scopus_tier,raw_records,incremental_raw_records,eligible_records,incremental_eligible_records,latin_affiliation_records,latin_affiliation_pct
+1,forensic_core,balanced,434,434,177,177,9,5.08
+2,fraud_accounting_context,balanced,2733,2564,1131,1035,23,2.03
+3,controlled_domain_extension,controlled_domain_extension,5087,4442,1652,1362,65,3.93
+4,iberian_language_extension,balanced_and_extension,144,141,8,7,4,50.0

@@ -1,0 +1,6 @@
+citation_rank,record_id,title,year,source,citations_scopus,is_latin_affiliation,is_oecd_g7_affiliation,country_codes
+1,S:84955290327,Feature engineering strategies for credit card fraud detection,2016,Expert Systems with Applications,357,False,True,LU
+2,S:85019927886,Mining corporate annual reports for intelligent detection of financial statement fraud – A comparative study of machine learning methods,2017,Knowledge Based Systems,293,False,True,CZ; PT
+3,S:85041728435,A Blockchain-Based Approach Towards Overcoming Financial Fraud in Public Sector Services,2017,Business and Information Systems Engineering,199,False,True,DE; DK; US
+4,S:85110917113,Intelligent Fraud Detection in Financial Statements Using Machine Learning and Data Mining: A Systematic Literature Review,2022,IEEE Access,163,False,True,CA
+5,S:85010304266,Data mining applications in accounting: A review of the literature and organizing framework,2017,International Journal of Accounting Information Systems,142,False,False,QA

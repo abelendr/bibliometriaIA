@@ -1,0 +1,13 @@
+{
+  "cutoff_date": "2026-07-22",
+  "scopus_records": 504,
+  "scopus_latin_records": 23,
+  "complete_authorship_records": 478,
+  "scopus_citations": 4191,
+  "robust_citation_records": 503,
+  "openalex_index_records": 2842,
+  "openalex_index_latin_records": 95,
+  "openalex_independent_records": 2581,
+  "openalex_independent_latin_records": 87,
+  "coverage_union_records": 2879
+}

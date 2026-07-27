@@ -1,0 +1,56 @@
+{
+  "version": "2.0",
+  "search_date": "2026-07-22",
+  "publication_from": "2014-01-01",
+  "publication_to": "2026-12-31",
+  "openalex_search_field": "title_and_abstract.search",
+  "openalex_per_page": 200,
+  "scopus_controlled_extension_records": 600,
+  "validation_cap": 50,
+  "validation_holdout_cap": 30,
+  "random_seed": 20260716,
+  "openalex_mailto": "",
+  "matching": {
+    "title_auto_accept": 0.96,
+    "title_review": 0.88,
+    "year_tolerance": 1
+  },
+  "eligible_document_types": [
+    "Article",
+    "Review",
+    "Conference Paper",
+    "Book Chapter"
+  ],
+  "scopus_query_tiers": [
+    {
+      "name": "balanced",
+      "query": "TITLE-ABS-KEY(((\"forensic audit*\" OR \"forensic accounting\" OR \"forensic analytics\" OR \"auditoria forense\" OR \"auditoría forense\" OR \"contabilidad forense\" OR \"contabilidade forense\") OR ((\"fraud detection\" OR \"financial fraud\" OR \"economic crime\" OR \"deteccion de fraude\" OR \"detección de fraude\" OR \"fraude financiero\") W/10 (audit* OR account* OR \"financial statement*\" OR \"internal control*\" OR \"public sector\" OR procurement OR tax OR taxation OR tributaria OR tributario))) AND (\"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"data mining\" OR \"natural language processing\" OR \"neural network*\" OR blockchain OR \"anomaly detection\" OR \"inteligencia artificial\" OR \"aprendizaje automatico\" OR \"aprendizaje automático\" OR \"aprendizado de maquina\" OR \"aprendizado de máquina\" OR \"mineria de datos\" OR \"minería de datos\" OR \"processamento de linguagem natural\")) AND PUBYEAR > 2013 AND PUBYEAR < 2027"
+    },
+    {
+      "name": "controlled_domain_extension",
+      "query": "TITLE-ABS-KEY((\"forensic audit*\" OR \"forensic accounting\" OR \"financial statement fraud\" OR \"accounting fraud\" OR \"financial fraud\" OR \"fraud detection\" OR \"economic crime\" OR \"procurement fraud\" OR \"public procurement\" OR corruption OR \"money laundering\" OR \"tax evasion\" OR \"tax fraud\" OR \"internal control*\" OR \"auditoria forense\" OR \"auditoría forense\" OR \"contabilidad forense\" OR \"contabilidade forense\" OR \"deteccion de fraude\" OR \"detección de fraude\" OR \"fraude financiero\" OR \"lavado de activos\" OR \"contratacion publica\" OR \"contratación pública\") AND (\"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"data mining\" OR \"natural language processing\" OR \"neural network*\" OR \"graph neural network*\" OR blockchain OR \"anomaly detection\" OR \"explainable ai\" OR xai OR \"inteligencia artificial\" OR \"aprendizaje automatico\" OR \"aprendizaje automático\" OR \"aprendizado de maquina\" OR \"aprendizado de máquina\" OR \"mineria de datos\" OR \"minería de datos\")) AND PUBYEAR > 2013 AND PUBYEAR < 2027"
+    }
+  ],
+  "openalex_searches": [
+    {
+      "name": "forensic_core",
+      "scopus_tier": "balanced",
+      "query": "(\"forensic accounting\" OR \"forensic audit\" OR \"forensic analytics\" OR \"auditoria forense\" OR \"auditoría forense\" OR \"contabilidad forense\" OR \"contabilidade forense\") AND (\"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"data mining\" OR \"natural language processing\" OR \"neural network\" OR blockchain OR \"anomaly detection\")"
+    },
+    {
+      "name": "fraud_accounting_context",
+      "scopus_tier": "balanced",
+      "query": "(\"fraud detection\" OR \"financial fraud\" OR \"economic crime\") AND (audit OR accounting OR \"financial statement\" OR \"internal control\" OR \"public sector\" OR procurement OR tax OR taxation) AND (\"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"data mining\" OR \"natural language processing\" OR \"neural network\" OR blockchain OR \"anomaly detection\")"
+    },
+    {
+      "name": "controlled_domain_extension",
+      "scopus_tier": "controlled_domain_extension",
+      "query": "(\"financial statement fraud\" OR \"accounting fraud\" OR \"procurement fraud\" OR \"public procurement\" OR \"tax evasion\" OR \"tax fraud\" OR \"money laundering\" OR corruption) AND (audit OR accounting OR financial OR tax OR procurement OR regulatory OR compliance OR \"internal control\" OR government) AND (\"artificial intelligence\" OR \"machine learning\" OR \"deep learning\" OR \"data mining\" OR \"natural language processing\" OR \"neural network\" OR \"graph neural network\" OR blockchain OR \"anomaly detection\" OR \"explainable ai\" OR xai)"
+    },
+    {
+      "name": "iberian_language_extension",
+      "scopus_tier": "balanced_and_extension",
+      "query": "(\"detección de fraude\" OR \"deteccion de fraude\" OR \"fraude financiero\" OR \"lavado de activos\" OR \"evasión tributaria\" OR \"evasion tributaria\" OR \"contratación pública\" OR \"contratacion publica\") AND (audit OR auditoria OR auditoría OR contabilidad OR contabilidade OR financiero OR tributaria OR publico OR público) AND (\"inteligencia artificial\" OR \"aprendizaje automatico\" OR \"aprendizaje automático\" OR \"aprendizado de maquina\" OR \"aprendizado de máquina\" OR \"mineria de datos\" OR \"minería de datos\" OR \"processamento de linguagem natural\")"
+    }
+  ]
+}

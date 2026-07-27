@@ -1,0 +1,77 @@
+period,keyword,records
+2014-2017,fraud detection,19
+2018-2021,fraud detection,23
+2022-2024,fraud detection,40
+2025-2026,fraud detection,87
+2014-2017,machine learning,2
+2018-2021,machine learning,15
+2022-2024,machine learning,27
+2025-2026,machine learning,39
+2014-2017,artificial intelligence,0
+2018-2021,artificial intelligence,4
+2022-2024,artificial intelligence,17
+2025-2026,artificial intelligence,36
+2014-2017,deep learning,0
+2018-2021,deep learning,2
+2022-2024,deep learning,12
+2025-2026,deep learning,32
+2014-2017,data mining,11
+2018-2021,data mining,9
+2022-2024,data mining,10
+2025-2026,data mining,7
+2014-2017,imbalanced data classification techniques,0
+2018-2021,imbalanced data classification techniques,2
+2022-2024,imbalanced data classification techniques,8
+2025-2026,imbalanced data classification techniques,82
+2014-2017,financial distress and bankruptcy prediction,0
+2018-2021,financial distress and bankruptcy prediction,1
+2022-2024,financial distress and bankruptcy prediction,5
+2025-2026,financial distress and bankruptcy prediction,77
+2014-2017,credit card fraud,2
+2018-2021,credit card fraud,3
+2022-2024,credit card fraud,1
+2025-2026,credit card fraud,34
+2014-2017,database transaction,0
+2018-2021,database transaction,1
+2022-2024,database transaction,2
+2025-2026,database transaction,32
+2014-2017,artificial neural network,1
+2018-2021,artificial neural network,2
+2022-2024,artificial neural network,0
+2025-2026,artificial neural network,21
+2014-2017,feature selection,4
+2018-2021,feature selection,2
+2022-2024,feature selection,2
+2025-2026,feature selection,11
+2014-2017,forensic accounting,0
+2018-2021,forensic accounting,1
+2022-2024,forensic accounting,11
+2025-2026,forensic accounting,11
+2014-2017,business,0
+2018-2021,business,0
+2022-2024,business,12
+2025-2026,business,9
+2014-2017,financial fraud detection,2
+2018-2021,financial fraud detection,2
+2022-2024,financial fraud detection,4
+2025-2026,financial fraud detection,8
+2014-2017,accounting,1
+2018-2021,accounting,1
+2022-2024,accounting,15
+2025-2026,accounting,7
+2014-2017,audit data,0
+2018-2021,audit data,2
+2022-2024,audit data,0
+2025-2026,audit data,0
+2014-2017,classification,2
+2018-2021,classification,3
+2022-2024,classification,0
+2025-2026,classification,0
+2014-2017,computational intelligence,3
+2018-2021,computational intelligence,0
+2022-2024,computational intelligence,0
+2025-2026,computational intelligence,0
+2014-2017,distance metrics,2
+2018-2021,distance metrics,0
+2022-2024,distance metrics,0
+2025-2026,distance metrics,0

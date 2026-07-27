@@ -1,0 +1,358 @@
+source,records_full,citations_full,mean_citations_full,records_robust,citations_robust,mean_citations_robust,median_citations_robust
+International Journal of Accounting Information Systems,4,313,78.25,4,313,78.25,69.0
+IEEE Access,7,298,42.57,7,298,42.57,11.0
+Knowledge Based Systems,3,293,97.67,3,293,97.67,0.0
+Business and Information Systems Engineering,1,199,199.0,1,199,199.0,199.0
+Springer Series in Supply Chain Management,1,96,96.0,1,96,96.0,96.0
+Wseas Transactions on Business and Economics,1,91,91.0,1,91,91.0,91.0
+Procedia Computer Science,3,90,30.0,3,90,30.0,25.0
+Future Internet,3,84,28.0,3,84,28.0,31.0
+Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining,1,78,78.0,1,78,78.0,78.0
+Lecture Notes in Networks and Systems,10,66,6.6,10,66,6.6,0.0
+2018 International Conference on Artificial Intelligence and Big Data Icaibd 2018,1,66,66.0,1,66,66.0,66.0
+Applied Soft Computing Journal,1,64,64.0,1,64,64.0,64.0
+Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics,5,62,12.4,5,62,12.4,7.0
+International Transactions in Operational Research,1,61,61.0,1,61,61.0,61.0
+Computers,1,59,59.0,1,59,59.0,59.0
+Sustainability Switzerland,2,58,29.0,2,58,29.0,29.0
+Decision Support Systems,2,57,28.5,2,57,28.5,28.5
+Engineering Technology and Applied Science Research,1,55,55.0,1,55,55.0,55.0
+Accounting and Finance,3,48,16.0,3,48,16.0,3.0
+Computers and Industrial Engineering,1,46,46.0,1,46,46.0,46.0
+Journal of Risk and Financial Management,13,45,3.46,13,45,3.46,0.0
+Machine Learning,1,45,45.0,1,45,45.0,45.0
+Mathematics,5,44,8.8,5,44,8.8,1.0
+International Journal of Organizational Analysis,1,44,44.0,1,44,44.0,44.0
+Information Processing and Management,2,43,21.5,2,43,21.5,21.5
+Global Business Review,2,39,19.5,2,39,19.5,19.5
+Journal of Financial Crime,1,37,37.0,1,37,37.0,37.0
+Journal of Accounting Research,1,35,35.0,1,35,35.0,35.0
+Cogent Business and Management,1,34,34.0,1,34,34.0,34.0
+Cognitive Computation,1,33,33.0,1,33,33.0,33.0
+Expert Systems with Applications,3,389,129.67,2,32,16.0,16.0
+Journal of Information Processing,1,32,32.0,1,32,32.0,32.0
+Intelligent Systems in Accounting Finance and Management,3,31,10.33,3,31,10.33,10.0
+Journal of Financial Reporting and Accounting,2,30,15.0,2,30,15.0,15.0
+Proceedings of the International Joint Conference on Neural Networks,2,29,14.5,2,29,14.5,14.5
+Proceeding 2017 3rd International Conference on Science in Information Technology Theory and Application of IT for Education Industry and Society in Big Data Era Icsitech 2017,1,29,29.0,1,29,29.0,29.0
+South African Computer Journal,1,28,28.0,1,28,28.0,28.0
+ACM International Conference Proceeding Series,5,27,5.4,5,27,5.4,4.0
+Pacific Asia Conference on Information Systems Pacis 2016 Proceedings,1,27,27.0,1,27,27.0,27.0
+Pattern Analysis and Applications,1,27,27.0,1,27,27.0,27.0
+Edpacs,3,26,8.67,3,26,8.67,11.0
+2024 6th International Conference on Data Driven Optimization of Complex Systems Docs 2024,1,26,26.0,1,26,26.0,26.0
+Advances in Accounting,1,24,24.0,1,24,24.0,24.0
+International Journal of Advanced Computer Science and Applications,3,23,7.67,3,23,7.67,0.0
+Optical Memory and Neural Networks Information Optics,1,22,22.0,1,22,22.0,22.0
+Proceedings of the 2023 2nd International Conference on Augmented Intelligence and Sustainable Systems Icaiss 2023,1,22,22.0,1,22,22.0,22.0
+Advances in Intelligent Systems and Computing,3,21,7.0,3,21,7.0,4.0
+Asian Review of Accounting,1,21,21.0,1,21,21.0,21.0
+2019 Systems and Information Engineering Design Symposium Sieds 2019,1,20,20.0,1,20,20.0,20.0
+African Journal of Science Technology Innovation and Development,1,20,20.0,1,20,20.0,20.0
+Journal of Business Economics,1,20,20.0,1,20,20.0,20.0
+Data Science and Management,1,19,19.0,1,19,19.0,19.0
+Computer Systems Science and Engineering,1,18,18.0,1,18,18.0,18.0
+Findings of the Association for Computational Linguistics Findings of Acl Emnlp 2020,1,18,18.0,1,18,18.0,18.0
+International Journal of Innovative Computing Information and Control,1,18,18.0,1,18,18.0,18.0
+Scientific Reports,9,17,1.89,9,17,1.89,1.0
+Journal of Ecohumanism,3,15,5.0,3,15,5.0,5.0
+Journal of Open Innovation Technology Market and Complexity,2,15,7.5,2,15,7.5,7.5
+Big Data Mining and Analytics,1,15,15.0,1,15,15.0,15.0
+International Journal of Systems Assurance Engineering and Management,1,15,15.0,1,15,15.0,15.0
+Revista De Contabilidad Spanish Accounting Review,1,14,14.0,1,14,14.0,14.0
+Communications in Computer and Information Science,4,13,3.25,4,13,3.25,0.0
+13th IEEE International Conference on Application of Information and Communication Technologies Aict 2019 Proceedings,1,13,13.0,1,13,13.0,13.0
+Ceur Workshop Proceedings,1,13,13.0,1,13,13.0,13.0
+2020 Conference on Information Communications Technology and Society Ictas 2020 Proceedings,1,12,12.0,1,12,12.0,12.0
+Journal of Theoretical and Applied Electronic Commerce Research,1,12,12.0,1,12,12.0,12.0
+Risti Revista Iberica De Sistemas E Tecnologias De Informacao,1,12,12.0,1,12,12.0,12.0
+2024 IEEE 9th International Conference for Convergence in Technology I2ct 2024,1,11,11.0,1,11,11.0,11.0
+Journal of Economic Criminology,2,10,5.0,2,10,5.0,5.0
+Lecture Notes in Business Information Processing,2,10,5.0,2,10,5.0,5.0
+Axioms,1,10,10.0,1,10,10.0,10.0
+IEEE Transactions on Information Forensics and Security,1,10,10.0,1,10,10.0,10.0
+International Journal of Information Systems and Project Management,1,10,10.0,1,10,10.0,10.0
+Modern Perspectives on Artificial Intelligence and Law,1,10,10.0,1,10,10.0,10.0
+Pacific Basin Finance Journal,1,10,10.0,1,10,10.0,10.0
+Proceedings of the 2015 10th IEEE Conference on Industrial Electronics and Applications Iciea 2015,1,10,10.0,1,10,10.0,10.0
+2015 Signal Processing and Intelligent Systems Conference Spis 2015,1,9,9.0,1,9,9.0,9.0
+Concurrency and Computation Practice and Experience,1,9,9.0,1,9,9.0,9.0
+Conference Proceedings IEEE International Conference on Systems Man and Cybernetics,1,9,9.0,1,9,9.0,9.0
+Computational Economics,3,8,2.67,3,8,2.67,2.0
+Cybersecurity,1,8,8.0,1,8,8.0,8.0
+Indonesian Journal of Electrical Engineering and Computer Science,1,8,8.0,1,8,8.0,8.0
+International Journal of Energy Economics and Policy,1,8,8.0,1,8,8.0,8.0
+Journal of Advanced Research in Dynamical and Control Systems,1,8,8.0,1,8,8.0,8.0
+Journal of Global Information Technology Management,1,8,8.0,1,8,8.0,8.0
+Neural Computing and Applications,1,8,8.0,1,8,8.0,8.0
+2019 IEEE 5th International Conference for Convergence in Technology I2ct 2019,1,7,7.0,1,7,7.0,7.0
+2020 International Workshop on Big Data and Information Security Iwbis 2020,1,7,7.0,1,7,7.0,7.0
+Demystifying the Dark Side of AI in Business,1,7,7.0,1,7,7.0,7.0
+Journal of Accounting and Organizational Change,1,7,7.0,1,7,7.0,7.0
+Journal of Information Systems Engineering and Business Intelligence,1,7,7.0,1,7,7.0,7.0
+Proceedings 2016 International Conference on Computational Science and Computational Intelligence Csci 2016,1,7,7.0,1,7,7.0,7.0
+Proceedings 2022 IEEE International Conference on Big Data Big Data 2022,1,7,7.0,1,7,7.0,7.0
+Proceedings of 2016 International Conference on Data and Software Engineering Icodse 2016,1,7,7.0,1,7,7.0,7.0
+Proceedings of 9th International Conference on Science Technology Engineering and Mathematics the Role of Emerging Technologies in Digital Transformation Iconstem 2024,1,7,7.0,1,7,7.0,7.0
+Proceedings of the 18th Conference on Computer Science and Intelligence Systems Fedcsis 2023,1,7,7.0,1,7,7.0,7.0
+Electronics Switzerland,2,6,3.0,2,6,3.0,3.0
+International Journal of Financial Studies,2,6,3.0,2,6,3.0,3.0
+Indian Journal of Computer Science and Engineering,1,6,6.0,1,6,6.0,6.0
+Ingenierie Des Systemes D Information,1,6,6.0,1,6,6.0,6.0
+International Journal of Intelligent Systems and Applications in Engineering,1,6,6.0,1,6,6.0,6.0
+Journal of Medical Internet Research,1,6,6.0,1,6,6.0,6.0
+International Review of Economics and Finance,6,5,0.83,6,5,0.83,0.0
+2021 IEEE International Conference on Emerging Trends in Industry 4 0 Eti 4 0 2021,1,5,5.0,1,5,5.0,5.0
+Econ Journal Watch,1,5,5.0,1,5,5.0,5.0
+Journal of Computational and Theoretical Nanoscience,1,5,5.0,1,5,5.0,5.0
+Soft Computing,1,5,5.0,1,5,5.0,5.0
+Journal of Forensic Accounting Research,2,4,2.0,2,4,2.0,2.0
+Springer Proceedings in Business and Economics,2,4,2.0,2,4,2.0,2.0
+Business Strategy and the Environment,1,4,4.0,1,4,4.0,4.0
+Heritage and Sustainable Development,1,4,4.0,1,4,4.0,4.0
+International Conference on Electrical Computer Communications and Mechatronics Engineering Iceccme 2023,1,4,4.0,1,4,4.0,4.0
+International Journal of Innovative Technology and Exploring Engineering,1,4,4.0,1,4,4.0,4.0
+Journal of Big Data,1,4,4.0,1,4,4.0,4.0
+Proceeding of 2024 International Conference on Communication Computing and Energy Efficient Technologies I3ceet 2024,1,4,4.0,1,4,4.0,4.0
+Proceedings 2015 IEEE International Conference on Smart City Smartcity 2015 Held Jointly with 8th IEEE International Conference on Social Computing and Networking Socialcom 2015 5th IEEE International Conference on Sustainable Computing and Communications Sustaincom 2015 2015 International Conference on Big Data Intelligence and Computing Datacom 2015 5th International Symposium on Cloud and Service Computing Sc2 2015,1,4,4.0,1,4,4.0,4.0
+Proceedings International Seminar on Intelligent Technology and Its Applications Isitia,1,4,4.0,1,4,4.0,4.0
+Artificial Intelligence and Accounting Ethical Legal and Social Implications,3,3,1.0,3,3,1.0,1.0
+Journal of Theoretical and Applied Information Technology,3,3,1.0,3,3,1.0,0.0
+Multidisciplinary Reviews,3,3,1.0,3,3,1.0,1.0
+Contributions to Finance and Accounting,2,3,1.5,2,3,1.5,1.5
+2019 11th International Conference on Information Technology and Electrical Engineering Icitee 2019,1,3,3.0,1,3,3.0,3.0
+2025 5th International Conference on Advances in Electrical Computing Communication and Sustainable Technologies Icaect 2025,1,3,3.0,1,3,3.0,3.0
+30th Americas Conference on Information Systems Amcis 2024,1,3,3.0,1,3,3.0,3.0
+Business Ethics the Environment and Responsibility,1,3,3.0,1,3,3.0,3.0
+Croatian Operational Research Review,1,3,3.0,1,3,3.0,3.0
+IEEE Internet of Things Journal,1,3,3.0,1,3,3.0,3.0
+Issues in Information Systems,1,3,3.0,1,3,3.0,3.0
+Journal of Public Budgeting Accounting and Financial Management,1,3,3.0,1,3,3.0,3.0
+Ksii Transactions on Internet and Information Systems,1,3,3.0,1,3,3.0,3.0
+Nature Communications,1,3,3.0,1,3,3.0,3.0
+Proceedings of International Conference on Technological Advancements and Innovations Ictai 2021,1,3,3.0,1,3,3.0,3.0
+Proceedings of the 2021 4th International Conference on Computing and Communications Technologies Iccct 2021,1,3,3.0,1,3,3.0,3.0
+Proceedings of the 24th Pacific Asia Conference on Information Systems Information Systems is for the Future Pacis 2020,1,3,3.0,1,3,3.0,3.0
+Proceedings of the 2nd IEEE International Conference on Social Sciences and Intelligence Management Ssim 2022,1,3,3.0,1,3,3.0,3.0
+Proceedings of the 3rd International Conference on Intelligent and Innovative Technologies in Computing Electrical and Electronics Iitcee 2025,1,3,3.0,1,3,3.0,3.0
+Webology,1,3,3.0,1,3,3.0,3.0
+Proceedings of SPIE the International Society for Optical Engineering,8,2,0.25,8,2,0.25,0.0
+Taltech Journal of European Studies,2,2,1.0,2,2,1.0,1.0
+2023 International Conference on Data Science Agents and Artificial Intelligence Icdsaai 2023,1,2,2.0,1,2,2.0,2.0
+2024 International Conference on Data Science and Its Applications Icodsa 2024,1,2,2.0,1,2,2.0,2.0
+2025 International Conference on Automation and Computation Autocom 2025,1,2,2.0,1,2,2.0,2.0
+ACM Transactions on Internet Technology,1,2,2.0,1,2,2.0,2.0
+Computer Engineering and Applications,1,2,2.0,1,2,2.0,2.0
+Conference on Human Factors in Computing Systems Proceedings,1,2,2.0,1,2,2.0,2.0
+Ethical Marketing Through Data Governance Standards and Effective Technology,1,2,2.0,1,2,2.0,2.0
+International Journal of Control Theory and Applications,1,2,2.0,1,2,2.0,2.0
+International Journal of Experimental Research and Review,1,2,2.0,1,2,2.0,2.0
+Journal of Optical Communications,1,2,2.0,1,2,2.0,2.0
+Journal of Physics Conference Series,1,2,2.0,1,2,2.0,2.0
+Proceedings 2023 IEEE International Conference on High Performance Computing and Communications Data Science and Systems Smart City and Dependability in Sensor Cloud and Big Data Systems and Application Hpcc Dss Smartcity Dependsys 2023,1,2,2.0,1,2,2.0,2.0
+Revolutionizing Business Practices Through Artificial Intelligence and Data Rich Environments,1,2,2.0,1,2,2.0,2.0
+Tourism Management,1,2,2.0,1,2,2.0,2.0
+Studies in Systems Decision and Control,5,1,0.2,5,1,0.2,0.0
+International Journal of Computational Intelligence Systems,3,1,0.33,3,1,0.33,0.0
+Journal of Computer Science,3,1,0.33,3,1,0.33,0.0
+Applied System Innovation,2,1,0.5,2,1,0.5,0.5
+Risks,2,1,0.5,2,1,0.5,0.5
+2024 9th International Conference on Big Data Analytics Icbda 2024,1,1,1.0,1,1,1.0,1.0
+2024 IEEE 2nd International Conference on Electrical Automation and Computer Engineering Iceace 2024,1,1,1.0,1,1,1.0,1.0
+2024 International Conference on Decision Aid Sciences and Applications Dasa 2024,1,1,1.0,1,1,1.0,1.0
+2025 3rd International Conference on Sustainable Computing and Smart Systems Icscss 2025,1,1,1.0,1,1,1.0,1.0
+27th Annual Americas Conference on Information Systems Amcis 2021,1,1,1.0,1,1,1.0,1.0
+3rd IEEE International Conference on Networks Multimedia and Information Technology Nmitcon 2025,1,1,1.0,1,1,1.0,1.0
+4th IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics Icdcece 2025,1,1,1.0,1,1,1.0,1.0
+AI in Digital Forensics and Cybercrime Investigation Methods Ethics and Emerging Technologies,1,1,1.0,1,1,1.0,1.0
+Addressing Corporate Scandals and Transgressions Through Governance and Social Responsibility,1,1,1.0,1,1,1.0,1.0
+Annals of Computer Science and Information Systems,1,1,1.0,1,1,1.0,1.0
+Artificial Intelligence Approaches to Sustainable Accounting,1,1,1.0,1,1,1.0,1.0
+Building Business Models with Machine Learning,1,1,1.0,1,1,1.0,1.0
+Csai 2025 Proceedings of 2025 9th International Conference on Computer Science and Artificial Intelligence,1,1,1.0,1,1,1.0,1.0
+Engineering Proceedings,1,1,1.0,1,1,1.0,1.0
+International Journal of Computer Applications in Technology,1,1,1.0,1,1,1.0,1.0
+International Journal of Innovation Creativity and Change,1,1,1.0,1,1,1.0,1.0
+International Journal of Machine Learning and Cybernetics,1,1,1.0,1,1,1.0,1.0
+International Journal on Recent and Innovation Trends in Computing and Communication,1,1,1.0,1,1,1.0,1.0
+Isdfs 2025 13th International Symposium on Digital Forensics and Security,1,1,1.0,1,1,1.0,1.0
+Journal of Accounting Literature,1,1,1.0,1,1,1.0,1.0
+Journal of Central Banking Law and Institutions,1,1,1.0,1,1,1.0,1.0
+Journal of Information and Communication Technology,1,1,1.0,1,1,1.0,1.0
+Journal of Risk and Insurance,1,1,1.0,1,1,1.0,1.0
+Journal of the Royal Statistical Society Series A Statistics in Society,1,1,1.0,1,1,1.0,1.0
+Management Science,1,1,1.0,1,1,1.0,1.0
+Navigating the World of Deepfake Technology,1,1,1.0,1,1,1.0,1.0
+Pacific Asia Conference on Information Systems,1,1,1.0,1,1,1.0,1.0
+Proceedings 3rd International Conference on Advances in Computing Communication and Applied Informatics Accai 2024,1,1,1.0,1,1,1.0,1.0
+Proceedings of the 2025 International Conference on Advanced Machine Learning and Data Science Amlds 2025,1,1,1.0,1,1,1.0,1.0
+Proceedings of the IEEE International Conference on Big Data and Smart Computing Bigcomp,1,1,1.0,1,1,1.0,1.0
+Service Oriented Computing and Applications,1,1,1.0,1,1,1.0,1.0
+Studies in Big Data,1,1,1.0,1,1,1.0,1.0
+Www 2026 Proceedings of the ACM Web Conference 2026,1,1,1.0,1,1,1.0,1.0
+Aip Conference Proceedings,7,0,0.0,7,0,0.0,0.0
+Discover Artificial Intelligence,4,0,0.0,4,0,0.0,0.0
+Applied Sciences Switzerland,3,0,0.0,3,0,0.0,0.0
+International Journal of Accounting,3,0,0.0,3,0,0.0,0.0
+2026 International Conference on Artificial Intelligence Systems and Emerging Technologies Icaiset 2026,2,0,0.0,2,0,0.0,0.0
+Accounting Research Journal,2,0,0.0,2,0,0.0,0.0
+Advance Sustainable Science Engineering and Technology,2,0,0.0,2,0,0.0,0.0
+Engineering Applications of Artificial Intelligence,2,0,0.0,2,0,0.0,0.0
+Frontiers in Artificial Intelligence and Applications,2,0,0.0,2,0,0.0,0.0
+Government Information Quarterly,2,0,0.0,2,0,0.0,0.0
+Iberian Conference on Information Systems and Technologies Cisti,2,0,0.0,2,0,0.0,0.0
+Information Switzerland,2,0,0.0,2,0,0.0,0.0
+Lecture Notes in Computer Science,2,0,0.0,2,0,0.0,0.0
+Proceedings of 2025 2nd International Conference on Economic Data Analytics and Artificial Intelligence Edai 2025,2,0,0.0,2,0,0.0,0.0
+Proceedings of 2025 International Conference on Information Economy Data Modeling and Cloud Computing Icidc 2025,2,0,0.0,2,0,0.0,0.0
+Proceedings of 2026 5th International Conference on Big Data Information and Computer Network Bdicn 2026,2,0,0.0,2,0,0.0,0.0
+Results in Control and Optimization,2,0,0.0,2,0,0.0,0.0
+SN Computer Science,2,0,0.0,2,0,0.0,0.0
+Statistics Optimization and Information Computing,2,0,0.0,2,0,0.0,0.0
+Studies in Computational Intelligence,2,0,0.0,2,0,0.0,0.0
+16th International Conference on Advances in Computing Control and Telecommunication Technologies Act 2025,1,0,0.0,1,0,0.0,0.0
+2024 5th International Conference on Data Analytics for Business and Industry Icdabi 2024,1,0,0.0,1,0,0.0,0.0
+2024 Asian Conference on Intelligent Technologies Acoit 2024,1,0,0.0,1,0,0.0,0.0
+2025 12th International Conference on Information Technology Computer and Electrical Engineering Icitacee 2025,1,0,0.0,1,0,0.0,0.0
+2025 6th International Conference on Data Analytics for Business and Industry Icdabi 2025,1,0,0.0,1,0,0.0,0.0
+2025 IEEE 1st Secure and Trustworthy Cyberinfrastructure for Iot and Microelectronics Satc 2025 Conference Proceedings,1,0,0.0,1,0,0.0,0.0
+2025 IEEE International Conference on Emerging Trends in Computing and Communication Etcom 2025,1,0,0.0,1,0,0.0,0.0
+2025 International Conference on Cognitive Computing in Engineering Communications Sciences and Biomedical Health Informatics Ic3ecsbhi 2025,1,0,0.0,1,0,0.0,0.0
+2025 International Conference on Computational Innovations and Engineering Sustainability Iccies 2025,1,0,0.0,1,0,0.0,0.0
+2025 International Conference on Computing and Communications Computingcon 2025,1,0,0.0,1,0,0.0,0.0
+2026 4th International Conference on Artificial Intelligence and Machine Learning Applications Healthcare and Internet of Things Aimla 2026,1,0,0.0,1,0,0.0,0.0
+2026 Asu International Conference in Emerging Technologies for Sustainability and Intelligent Systems Icetsis 2026,1,0,0.0,1,0,0.0,0.0
+2026 IEEE 15th International Conference on Communication Systems and Network Technologies Csnt 2026,1,0,0.0,1,0,0.0,0.0
+2026 IEEE International Conference for Convergence in Computing Technology I3ctcon 2026,1,0,0.0,1,0,0.0,0.0
+2026 IEEE International Conference on Power Electronics and Green Energy Icpege 2026,1,0,0.0,1,0,0.0,0.0
+2026 International Conference on Intelligent Systems in Engineering Secured Systems and Cybersecurity Icisessc 2026,1,0,0.0,1,0,0.0,0.0
+20th Americas Conference on Information Systems Amcis 2014,1,0,0.0,1,0,0.0,0.0
+2nd International Conference on Emerging Research in Computational Science Icercs 2024,1,0,0.0,1,0,0.0,0.0
+3rd International Conference on Data Science and Information System Icdsis 2025,1,0,0.0,1,0,0.0,0.0
+3rd International Conference on Integrated Intelligence and Communication Systems Iciics 2026,1,0,0.0,1,0,0.0,0.0
+4th International Conference on Automation Computing and Renewable Systems Icacrs 2025 Proceedings,1,0,0.0,1,0,0.0,0.0
+6th International Conference on Recent Trends in Computer Science and Technology Icrtcst 2026 Proceedings,1,0,0.0,1,0,0.0,0.0
+AI S Transformative Impact on Finance Auditing and Investment,1,0,0.0,1,0,0.0,0.0
+AI Transformations in Global Legal Systems,1,0,0.0,1,0,0.0,0.0
+AI and Society,1,0,0.0,1,0,0.0,0.0
+Advances in Transdisciplinary Engineering,1,0,0.0,1,0,0.0,0.0
+Adversarial AI and Data Poisoning in Federated Learning,1,0,0.0,1,0,0.0,0.0
+African Multidisciplinary Tax Journal Amtj,1,0,0.0,1,0,0.0,0.0
+Algorithms,1,0,0.0,1,0,0.0,0.0
+Applied Artificial Intelligence,1,0,0.0,1,0,0.0,0.0
+Applied Intelligence,1,0,0.0,1,0,0.0,0.0
+Applied Soft Computing,1,0,0.0,1,0,0.0,0.0
+Arabian Journal for Science and Engineering,1,0,0.0,1,0,0.0,0.0
+Array,1,0,0.0,1,0,0.0,0.0
+Asian Academy of Management Journal of Accounting and Finance,1,0,0.0,1,0,0.0,0.0
+Astronomy and Computing,1,0,0.0,1,0,0.0,0.0
+Bangladesh Journal of Multidisciplinary Scientific Research,1,0,0.0,1,0,0.0,0.0
+British Journal of Political Science,1,0,0.0,1,0,0.0,0.0
+China Journal of Econometrics,1,0,0.0,1,0,0.0,0.0
+Competitiveness Review,1,0,0.0,1,0,0.0,0.0
+Contributions to Management Science,1,0,0.0,1,0,0.0,0.0
+Corporate and Business Strategy Review,1,0,0.0,1,0,0.0,0.0
+Decision Making Applications in Management and Engineering,1,0,0.0,1,0,0.0,0.0
+Digital Defence Harnessing the Power of Artificial Intelligence for Cybersecurity and Digital Forensics,1,0,0.0,1,0,0.0,0.0
+Digital Finance,1,0,0.0,1,0,0.0,0.0
+Digital Horizons Innovating Public Administration Engineering and Sustainable Business,1,0,0.0,1,0,0.0,0.0
+Digital Technologies and Transformations in Public Administration Engineering and Sustainable Business,1,0,0.0,1,0,0.0,0.0
+Discover Computing,1,0,0.0,1,0,0.0,0.0
+Dyna Colombia,1,0,0.0,1,0,0.0,0.0
+Edelweiss Applied Science and Technology,1,0,0.0,1,0,0.0,0.0
+Ekonomicky Casopis,1,0,0.0,1,0,0.0,0.0
+Electronic Commerce Research and Applications,1,0,0.0,1,0,0.0,0.0
+Emerging Electrical and Computer Technologies for Smart Cities Modelling Solution Techniques and Applications,1,0,0.0,1,0,0.0,0.0
+Empowering Learners with AI Strategies Ethics and Frameworks,1,0,0.0,1,0,0.0,0.0
+Engineering Construction and Architectural Management,1,0,0.0,1,0,0.0,0.0
+Engineering Reports,1,0,0.0,1,0,0.0,0.0
+Enhancing Financial Decision Making Through AI and Accounting Systems,1,0,0.0,1,0,0.0,0.0
+Eset 2024 Conference Proceedings of the 2024 8th International Conference on E Society E Education and E Technology,1,0,0.0,1,0,0.0,0.0
+European Journal of Finance,1,0,0.0,1,0,0.0,0.0
+Forensic Science International Digital Investigation,1,0,0.0,1,0,0.0,0.0
+Foundations of Artificial Intelligence in Finance Insights for Practitioners with Applications and Case Studies,1,0,0.0,1,0,0.0,0.0
+Frontiers in Blockchain,1,0,0.0,1,0,0.0,0.0
+Future Technology,1,0,0.0,1,0,0.0,0.0
+IEEE Transactions on Big Data,1,0,0.0,1,0,0.0,0.0
+Icdt 2025 3rd International Conference on Disruptive Technologies,1,0,0.0,1,0,0.0,0.0
+Iceis 2017 Proceedings of the 19th International Conference on Enterprise Information Systems,1,0,0.0,1,0,0.0,0.0
+Ichora 2026 8th International Congress on Human Computer Interaction Optimization and Robotic Applications Proceedings,1,0,0.0,1,0,0.0,0.0
+Icic Express Letters,1,0,0.0,1,0,0.0,0.0
+Icimmi 2025 7th International Conference on Information Management and Machine Intelligence,1,0,0.0,1,0,0.0,0.0
+Iet Conference Proceedings,1,0,0.0,1,0,0.0,0.0
+Information and Communication Systems,1,0,0.0,1,0,0.0,0.0
+Innovative Law and Business in the Digital Era Enhancing Financial Technological and Legal Literacy for A Sustainable Education,1,0,0.0,1,0,0.0,0.0
+Intelligent Computing,1,0,0.0,1,0,0.0,0.0
+International Computer Conference on Wavelet Active Media Technology and Information Processing Iccwamtip,1,0,0.0,1,0,0.0,0.0
+International Conference on Artificial Intelligence Computer Data Sciences and Applications Acdsa 2025,1,0,0.0,1,0,0.0,0.0
+International Conference on Enterprise Information Systems Iceis Proceedings,1,0,0.0,1,0,0.0,0.0
+International Conference on Software Systems and Information Technology Ssitcon 2025,1,0,0.0,1,0,0.0,0.0
+International Journal of Accounting and Economics Studies,1,0,0.0,1,0,0.0,0.0
+International Journal of Analysis and Applications,1,0,0.0,1,0,0.0,0.0
+International Journal of Artificial Intelligence and Machine Learning,1,0,0.0,1,0,0.0,0.0
+International Journal of Computer Network and Information Security,1,0,0.0,1,0,0.0,0.0
+International Journal of Data and Network Science,1,0,0.0,1,0,0.0,0.0
+International Journal of Digital Accounting Research,1,0,0.0,1,0,0.0,0.0
+International Journal of Information Engineering and Electronic Business,1,0,0.0,1,0,0.0,0.0
+International Journal of Innovation and Technology Management,1,0,0.0,1,0,0.0,0.0
+International Journal of Mathematical Engineering and Management Sciences,1,0,0.0,1,0,0.0,0.0
+International Journal of Public Administration in the Digital Age,1,0,0.0,1,0,0.0,0.0
+International Journal of Security and Its Applications,1,0,0.0,1,0,0.0,0.0
+International Journal on Electrical Engineering and Informatics,1,0,0.0,1,0,0.0,0.0
+Itnow,1,0,0.0,1,0,0.0,0.0
+Journal of Business Economics and Management,1,0,0.0,1,0,0.0,0.0
+Journal of Decision Systems,1,0,0.0,1,0,0.0,0.0
+Journal of Engineering and Technology for Industrial Applications,1,0,0.0,1,0,0.0,0.0
+Journal of Finance and Data Science,1,0,0.0,1,0,0.0,0.0
+Journal of Global Responsibility,1,0,0.0,1,0,0.0,0.0
+Journal of Management in Engineering,1,0,0.0,1,0,0.0,0.0
+Journal of Mathematics,1,0,0.0,1,0,0.0,0.0
+Journal of Statistical Theory and Applications,1,0,0.0,1,0,0.0,0.0
+Knowledge and Information Systems,1,0,0.0,1,0,0.0,0.0
+Learning and Analytics in Intelligent Systems,1,0,0.0,1,0,0.0,0.0
+Mathematical and Computational Applications,1,0,0.0,1,0,0.0,0.0
+Nusantara Journal of Law Studies,1,0,0.0,1,0,0.0,0.0
+Plos One,1,0,0.0,1,0,0.0,0.0
+Proceedings 2025 IEEE 3rd International Symposium on Sustainable Energy Signal Processing and Cybersecurity Isssc 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings 2025 IEEE International Conference on Future Machine Learning and Data Science Fmlds 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings 2026 International Russian Smart Industry Conference Smartindustrycon 2026,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2024 5th International Conference on Big Data Economy and Information Management Bdeim 2024,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2025 2nd International Conference on Artificial Intelligence Digital Media Technology and Interaction Design Icadi 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2025 5th International Conference on Computational Modeling Simulation and Data Analysis Cmsda 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2025 6th International Conference on Big Data Economy and Information Management Bdeim 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2025 6th International Conference on Computer Science and Management Technology Iccsmt 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2025 IEEE International Conference on Contemporary Computing and Communications Inc4 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2025 International Conference on Digital Transformation and Management Dtm 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2025 International Conference on Economic Management and Big Data Application Icembda 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2026 International Conference on AI Decision Making and Management Aidmm 2026,1,0,0.0,1,0,0.0,0.0
+Proceedings of 2026 International Conference on Big Data and Informatization Education Icbdie 2026,1,0,0.0,1,0,0.0,0.0
+Proceedings of 7th International Conference on Intelligent Communication Technologies and Virtual Mobile Networks Icicv 2026,1,0,0.0,1,0,0.0,0.0
+Proceedings of 8th International Conference on Trends in Electronics and Informatics Icoei 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of IEEE International Conference on Emerging Engineering Technologies and Applications IC Eeta 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of the 2025 14th International Conference on System Modeling and Advancement in Research Trends Smart 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of the 2025 3rd International Conference on Advances in Computation Communication and Information Technology Icaiccit 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of the 2025 IEEE International Conference on Computation Big Data and Engineering Iccbe 2025,1,0,0.0,1,0,0.0,0.0
+Proceedings of the 2026 12th International Conference on Communication and Signal Processing Iccsp 2026,1,0,0.0,1,0,0.0,0.0
+Proceedings of the 2nd IEEE International Conference on Networking and Communications 2024 Icnwc 2024,1,0,0.0,1,0,0.0,0.0
+Proceedings of the 2nd International Conference on Digital Society Information Science and Risk Management Icdir 2026,1,0,0.0,1,0,0.0,0.0
+Proceedings of the 6th International Conference on Pervasive Computing and Social Networking Icpcsn 2026,1,0,0.0,1,0,0.0,0.0
+Proceedings of the IEEE International Conference on Big Data Bigdata,1,0,0.0,1,0,0.0,0.0
+Proceedings of the International Conference on Industrial Engineering and Operations Management,1,0,0.0,1,0,0.0,0.0
+Proceedings of the Laccei International Multi Conference for Engineering Education and Technology,1,0,0.0,1,0,0.0,0.0
+Proceedings on Engineering Sciences,1,0,0.0,1,0,0.0,0.0
+Quality and Quantity,1,0,0.0,1,0,0.0,0.0
+Redefining Auditing in the Digital Era Global Perspectives on Technology Security and Leadership,1,0,0.0,1,0,0.0,0.0
+Results in Engineering,1,0,0.0,1,0,0.0,0.0
+Revista General De Derecho Administrativo,1,0,0.0,1,0,0.0,0.0
+Securing Large Language Models Against Emerging Threats,1,0,0.0,1,0,0.0,0.0
+Sigma Journal of Engineering and Natural Sciences,1,0,0.0,1,0,0.0,0.0
+Sisy 2025 IEEE 23rd International Symposium on Intelligent Systems and Informatics Proceedings,1,0,0.0,1,0,0.0,0.0
+Smart Innovation Systems and Technologies,1,0,0.0,1,0,0.0,0.0
+Springer Proceedings in Physics,1,0,0.0,1,0,0.0,0.0
+Ssrg International Journal of Electronics and Communication Engineering,1,0,0.0,1,0,0.0,0.0
+Sustainable Finance,1,0,0.0,1,0,0.0,0.0
+Systems,1,0,0.0,1,0,0.0,0.0
+Systems and Soft Computing,1,0,0.0,1,0,0.0,0.0
+Transforming Government People Process and Policy,1,0,0.0,1,0,0.0,0.0
+Trends and Challenges of Electronic Finance Perspectives from Emerging Markets,1,0,0.0,1,0,0.0,0.0
+Urban Science,1,0,0.0,1,0,0.0,0.0

@@ -1,0 +1,1386 @@
+keyword,records
+fraud detection,106
+imbalanced data classification techniques,92
+financial distress and bankruptcy prediction,83
+machine learning,83
+artificial intelligence,57
+deep learning,46
+credit card fraud,40
+data mining,37
+financial statement fraud,36
+database transaction,35
+financial fraud,30
+credit card,29
+audit,28
+blockchain technology applications and security,27
+auditing,26
+explainable artificial intelligence (xai,26
+anomaly detection,25
+blockchain,25
+feature (linguistics,25
+accounting,24
+artificial neural network,24
+forensic accounting,23
+business,21
+random forest,21
+corporate governance,20
+earnings management,20
+governance,20
+feature selection,19
+key (lock,19
+big data,17
+computer science,17
+interpretability,17
+financial fraud detection,16
+graph,16
+money laundering,16
+payment,16
+and governance,15
+crime,15
+illicit activities,15
+corruption and economic development,14
+financial statement,14
+stock market forecasting methods,14
+ethics and social impacts of ai,13
+transaction data,13
+cryptocurrency,12
+ensemble learning,12
+tax fraud detection,12
+advanced graph neural networks,11
+convolutional neural network,11
+fraud,11
+risk management,11
+tax evasion,11
+data analytics,10
+fintech,10
+transparency (behavior,10
+artificial intelligence (ai,9
+financial services,9
+financial statement fraud detection,9
+oversampling,9
+scalability,9
+benford’s law and fraud detection,8
+explainable ai,8
+process (computing,8
+procurement,8
+spam and phishing detection,8
+xgboost,8
+financial transaction,7
+neural networks,7
+robustness (evolution,7
+software deployment,7
+support vector machine,7
+tax fraud,7
+accounting fraud,6
+accounting fraud detection,6
+ai,6
+automation,6
+benchmark (surveying,6
+big data analytics,6
+context (archaeology,6
+crowdfunding,6
+decision tree,6
+digital finance,6
+electricity theft detection techniques,6
+feature engineering,6
+finance,6
+graph neural network,6
+identification (biology,6
+internal audit,6
+logistic regression,6
+natural language processing,6
+political science,6
+recall,6
+supervised learning,6
+accounting information system,5
+adversarial system,5
+bibliometric analysis,5
+classification,5
+data science,5
+ethereum,5
+explainable artificial intelligence,5
+false positive paradox,5
+federated learning,5
+gradient boosting,5
+impact of ai and big data on business and society,5
+language change,5
+literature review,5
+mechanism (biology,5
+node (physics,5
+pattern recognition (psychology,5
+risk assessment,5
+transparency,5
+adversarial robustness in machine learning,4
+analytics,4
+artificial intelligence in healthcare,4
+autoencoder,4
+class imbalance,4
+cloud computing,4
+cost sensitive learning,4
+cybercrime and law enforcement studies,4
+economic growth,4
+energy,4
+environment,4
+field (mathematics,4
+financial auditing,4
+financial reporting and xbrl,4
+financial statements,4
+focus (optics,4
+fraud prevention,4
+genetic algorithm,4
+inference,4
+internet of things and ai,4
+law,4
+lstm,4
+modular design,4
+pipeline (software,4
+predictive analytics,4
+principal component analysis,4
+psychology,4
+public procurement,4
+public procurement and policy,4
+public sector,4
+reinforcement learning,4
+smart contract,4
+smote,4
+tax compliance,4
+work (physics,4
+accountability,3
+accounting profession,3
+adaptability,3
+anomaly detection techniques and applications,3
+architecture,3
+binary classification,3
+blockchain technology,3
+boosting (machine learning,3
+class (philosophy,3
+classifier (uml,3
+clustering,3
+compliance (psychology,3
+component,3
+computational intelligence,3
+concept drift,3
+constructive fraud,3
+corporate financial fraud,3
+creative accounting,3
+credit card fraud detection,3
+data pre processing,3
+data stream mining techniques,3
+database,3
+debit card,3
+detection,3
+digital accounting,3
+dimensionality reduction,3
+ethics in business and education,3
+f1 score,3
+financial audit,3
+financial statement frauds,3
+forensic science,3
+fraudulent financial statements,3
+fraudulent transactions,3
+government (linguistics,3
+history,3
+hyperparameter,3
+information technology audit,3
+investment (military,3
+knowledge graph,3
+lightgbm,3
+machine learning algorithms,3
+management accounting,3
+noise (video,3
+perspective (graphical,3
+preprocessor,3
+privacy preserving technologies in data,3
+real time analytics,3
+regulatory compliance,3
+resampling,3
+sentiment analysis,3
+shap,3
+support vector machines,3
+systematic literature review,3
+task (project management,3
+taxation,3
+taxation and compliance studies,3
+technology,3
+text mining,3
+topic modeling,3
+transaction processing,3
+transformative learning,3
+undersampling,3
+world wide web,3
+accounting automation,2
+accuracy,2
+agency (philosophy,2
+ai in auditing,2
+and intellectual property,2
+anonymity,2
+archaeology,2
+artificial intelligence in healthcare and education,2
+artificial intelligence in law,2
+asset (computer security,2
+atm card,2
+audit data,2
+audit quality,2
+audit technology,2
+auto encoder,2
+benford’s law,2
+bibliometric review,2
+bibliometrics,2
+big data and business intelligence,2
+bitcoin,2
+bp neural network,2
+business and economic development,2
+capital market,2
+china,2
+classification accuracy,2
+classification algorithms,2
+cluster analysis,2
+confidentiality,2
+confusion matrix,2
+consistency (knowledge bases,2
+construct (python library,2
+control (management,2
+corporate social responsibility reporting,2
+corruption detection,2
+cost accounting,2
+credit card interest,2
+currency recognition and detection,2
+cybersecurity,2
+data breach,2
+data mining techniques,2
+data preprocessing,2
+decision support system,2
+deep belief network,2
+deep neural networks,2
+design science,2
+digital forensics,2
+discriminative model,2
+distance metrics,2
+dual (grammatical number,2
+e government and public services,2
+e procurement,2
+economics,2
+emerging markets,2
+engineering,2
+ensemble models,2
+evaluation metrics,2
+evasion (ethics,2
+explainable ai (xai,2
+financial accounting,2
+financial anomaly detection,2
+financial data analysis,2
+financial disclosure,2
+financial frauds,2
+financial regulation,2
+forensic audit,2
+forensic auditing,2
+formatting,2
+framework,2
+fraud detection techniques,2
+frauds,2
+fuzzy logic,2
+generative adversarial network,2
+generative grammar,2
+generative model,2
+graph analysis,2
+graph neural networks,2
+health care,2
+health insurance,2
+healthcare fraud detection,2
+heuristics,2
+imbalanced data,2
+imputation,2
+industry 4.0,2
+interactive machine learning,2
+internal control,2
+isolation forest,2
+joint audit,2
+leverage (statistics,2
+lime,2
+long short term memory,2
+long short term memory (lstm,2
+media influence and politics,2
+meta learning,2
+metaheuristic,2
+missing values,2
+multi label classification,2
+natural language,2
+neural network,2
+order (exchange,2
+outlier detection,2
+particle swarm optimization (pso,2
+performance metric,2
+precision,2
+precision and recall,2
+prediction,2
+predictive modeling,2
+predictive modelling,2
+probabilistic logic,2
+procurement fraud,2
+quality audit,2
+quantum,2
+quantum computing algorithms and architecture,2
+quantum information and cryptography,2
+quantum many body systems,2
+random forest algorithm,2
+ranking (information retrieval,2
+raw data,2
+relevance (law,2
+representation learning,2
+residual,2
+resilience (materials science,2
+revenue,2
+risk mitigation,2
+robotic process automation applications,2
+sample (material,2
+small and medium enterprises,2
+social psychology,2
+sociology,2
+software system performance and reliability,2
+stakeholder,2
+statement (logic,2
+structural analysis,2
+style,2
+styling,2
+sustainability,2
+sustainable development,2
+sustainable finance and green bonds,2
+svm,2
+synthetic data,2
+systemic risk,2
+tax,2
+tax credit,2
+taxpayer,2
+traceability,2
+transactional leadership,2
+transformer,2
+unstructured data,2
+unsupervised learning,2
+vehicle license plate recognition,2
+vulnerability (computing,2
+warning system,2
+weighting,2
+a uc roc,1
+aato framework,1
+account profiling,1
+account takeover,1
+accountants,1
+accounting data,1
+accounting education and careers,1
+accounting estimate,1
+accounting family decomposition,1
+accounting fraud identification model,1
+accounting governance,1
+accounting information,1
+accounting information systems,1
+accounting judgement,1
+accounting practices,1
+accounting research,1
+accounting systematic analysis,1
+accrual earning management,1
+actuarial science,1
+ad valorem tax,1
+ada boost classifier,1
+adaboost,1
+adaptive credible assertion,1
+adaptive density based clustering,1
+adoption,1
+advait,1
+advanced text analysis techniques,1
+adversarial autoencoders,1
+adversarial machine learning,1
+adwin,1
+agglomerative hierarchical clustering,1
+agile audit,1
+ai and blockchain integration,1
+ai and multimedia in education,1
+ai assisted accounting systems,1
+ai fraud detection,1
+ai in finance,1
+ai integration in taxation practices,1
+ai technologies,1
+algorithm,1
+algorithmic decision making,1
+algorithmic governance,1
+algorithms,1
+altman z score model,1
+aml,1
+analysis,1
+analytical accounting,1
+anchors,1
+ancient history,1
+and blockchain technology,1
+and transportation policies,1
+annual report,1
+annual reports,1
+ant colony optimization,1
+anti abuse,1
+anti money laundering,1
+anti money laundering (aml,1
+applied machine learning,1
+applied statistical analysis,1
+area under roc curve,1
+aritificail intelligence,1
+artefact,1
+artificial bee colony algorithm,1
+artificial immune system(ais,1
+artificial intelligence adoption,1
+artificial intelligence applications,1
+artificial intelligence in accounting,1
+artificial intelligence techniques,1
+artificial neural networks,1
+association and link analysis,1
+association rule mining,1
+attention,1
+auction theory and applications,1
+audit accumen structures,1
+audit analytics,1
+audit cost simulation,1
+audit evidence chain,1
+audit opinion on financial statements,1
+audit opinion prediction,1
+audit plan,1
+audit practices,1
+audit process,1
+audit process automation,1
+audit regulations,1
+audit risk,1
+audit risk classification,1
+audit standards,1
+audit toolkit,1
+audit trail,1
+audit trails,1
+auditing model,1
+auditing technology,1
+auditor competencies,1
+auditor ethics,1
+auditor roles evolution,1
+auditors,1
+authentication,1
+automated accounting,1
+automated anomaly detection,1
+automated fraud detection,1
+automation in auditing,1
+b2b retail verification,1
+backpropagation,1
+bag of visual words,1
+bangladesh,1
+bank transfers,1
+banking sector,1
+banking systems,1
+bayesian networks,1
+bct,1
+behavioral finance,1
+behavioural data,1
+benchmarking,1
+beneficiary,1
+beneish,1
+beneish m score model,1
+beneish model,1
+benford's law,1
+bert,1
+bert model,1
+best practice,1
+biblioshiny,1
+bidirectional gan,1
+big data analysis,1
+big data and artificial intelligence synergy,1
+big data in accounting,1
+big data technology,1
+binary decision diagram,1
+binary number,1
+binary opposition,1
+biological immune system principles(bisp,1
+biology,1
+biometric authentication,1
+blockchain audit,1
+blockchain consensus mechanism,1
+blockchain development platform,1
+box office fraud,1
+brain tumor detection and classification,1
+bse,1
+budget constraint,1
+business intelligence,1
+calibration,1
+card security code,1
+cas,1
+categorical variable,1
+centrality,1
+ceo characteristics,1
+chaid,1
+chapter aware attention,1
+chartered accounting firm,1
+chief procurement officer,1
+china a share,1
+china's a share market,1
+ciae calibration,1
+climate resilient economies,1
+clonal selection algorithm,1
+coalition detection,1
+codes: d8,1
+coh–metrix,1
+collaboration patterns,1
+collaborative governance,1
+common law,1
+comparative study,1
+competence (human resources,1
+competitive advantage,1
+complementarity (molecular biology,1
+compliance,1
+component (thermodynamics,1
+computation,1
+computational and text analysis methods,1
+computational astrophysics,1
+computational learning theory,1
+computational linguistics,1
+computational physics and python applications,1
+computer assisted audit tools and techniques,1
+computer security,1
+computerized accounting,1
+condition monitoring,1
+confidence,1
+consistency regulation,1
+constraint (computer aided design,1
+construction project management and performance,1
+content analysis,1
+contingency theory,1
+continuous audit,1
+continuous auditing,1
+contrastive learning,1
+control risk,1
+control theory (sociology,1
+convolutional neural networks,1
+convolutional neural networks (cnns,1
+corporate auditing,1
+corporate culture,1
+corporate fraud,1
+corporate governance variables,1
+corporate tax,1
+corporate tax compliance,1
+corporate taxation and avoidance,1
+corporate transactions,1
+corporate violations,1
+correlated topic model,1
+correlation based filter feature selection methods,1
+correlation information,1
+corruption risk assessment,1
+cost sensitive classification,1
+counterfactual thinking,1
+covid 19,1
+credibility,1
+credit risk,1
+cross entity modeling,1
+cross modal attention,1
+cross network,1
+cross organization data security,1
+cryptocurrencies,1
+cryptographic hash functions,1
+ctar,1
+ctas,1
+curriculum,1
+cusboost,1
+customer perception,1
+customer trust recovery,1
+cyber forensic accounting,1
+cyber security,1
+cybersecurity framework,1
+data analysis,1
+data control technology,1
+data driven audit,1
+data generation,1
+data identification,1
+data imbalance,1
+data integrity,1
+data labeling,1
+data mining algorithms,1
+data mining algorithms and applications,1
+data mining and machine learning applications,1
+data modeling,1
+data privacy,1
+data processing model,1
+data protection,1
+data regression analysis,1
+data sample mapping scheme,1
+data set,1
+data stream mining,1
+datamining,1
+dataset,1
+decentralized application(dapp,1
+decentralized finance (defi,1
+deception,1
+decision curve analysis,1
+decision making and technology integration,1
+decision oriented framework,1
+decision problem,1
+decision support framework,1
+decision tree regression,1
+deep forest,1
+deep neural networks (dnn,1
+deep q learning network (dqn,1
+deferred tax,1
+demonstration experiment,1
+densenet,1
+density based clustering,1
+dental audit,1
+derivative (finance,1
+descriptive analytics,1
+detection framework,1
+detection model,1
+detection models,1
+detection of financial fraud,1
+detection technology,1
+developing nations,1
+dhfl scam,1
+dice,1
+differential privacy,1
+digital audit,1
+digital auditing,1
+digital banking,1
+digital banking security,1
+digital economy and work transformation,1
+digital governance,1
+digital government,1
+digital transformation in law,1
+digitalization economy,1
+dimension (graph theory,1
+directive,1
+disconnection,1
+distributed denial of service (ddos) attack,1
+distributed hash table,1
+distributed learning,1
+diverse aspects of tourism research,1
+diverse counterfactual explanations,1
+dividend,1
+dividend policy,1
+documentation,1
+double spending,1
+double taxation treaties,1
+drug use,1
+dwd model,1
+dynamic analysis,1
+dynamic priority based leader election,1
+dynamic time warping,1
+dynamic transaction graph,1
+dynamics (music,1
+e banking,1
+e commerce fraud,1
+e government,1
+e5,1
+earnings manipulation,1
+ecology,1
+econometric analysis,1
+econometric model,1
+economic and technological innovation,1
+economic indicator,1
+economics of blockchain,1
+edge computing,1
+education and training,1
+efficiency,1
+ehealth,1
+electronic payment,1
+elliptic,1
+embedding,1
+embezzlement,1
+emerging trends,1
+empirical evidence,1
+empirical research,1
+energy load and power forecasting,1
+energy market sustainability,1
+enforcement,1
+engineering ethics,1
+ensemble,1
+ensemble forecasting,1
+ensemble learning algorithms,1
+ensemble learning classifiers,1
+ensemble lstm,1
+ensemble methods,1
+ensemble model,1
+enterprise resource planning,1
+enterprise resource planning (erp) systems,1
+enterprise risk management,1
+environmental governance,1
+environmental impact and sustainability,1
+environmental planning,1
+environmental policy,1
+environmental pollution,1
+environmental protection,1
+environmental science,1
+environmental sustainability in business,1
+equity (law,1
+esg reporting,1
+etc,1
+ethical ai,1
+ethical finances,1
+european union,1
+event (particle physics,1
+event driven system,1
+evidence based practice,1
+evidence theory,1
+ex plainable ai,1
+exception prioritization,1
+experimental behavioral economics studies,1
+expert systems,1
+explainability ai,1
+explainable fraud detection,1
+exploit,1
+extant taxon,1
+external audit,1
+external auditor,1
+external audits,1
+extreme gradient boosting,1
+extreme learning machine,1
+face (sociological concept,1
+fairness aware machine learning,1
+falsified financial statements,1
+family firms,1
+fdgars,1
+feature extraction,1
+feature learning,1
+feature selection algorithm,1
+feature selection process,1
+features importance,1
+federated transformer network,1
+filter (signal processing,1
+finance sector,1
+financial,1
+financial accounting fraud classification,1
+financial analytics,1
+financial anomaly indicators,1
+financial automation,1
+financial corruption,1
+financial crime,1
+financial data mining,1
+financial deception,1
+financial forensics,1
+financial fraud analysis,1
+financial fraud identification,1
+financial inclusion,1
+financial indicators,1
+financial institution,1
+financial institutions,1
+financial instrument,1
+financial integrity,1
+financial irregularities,1
+financial loses,1
+financial networks,1
+financial oversight,1
+financial ratio,1
+financial ratios,1
+financial reporting fraud,1
+financial restatements,1
+financial risk analysis,1
+financial risk modeling,1
+financial security,1
+financial stability,1
+financial statement fraud prediction,1
+financial statements fraud detection,1
+financial statements means clustering,1
+financial system,1
+financial technology,1
+financial text analysis,1
+finbert,1
+fingpt,1
+finllama,1
+fiqh,1
+fiscal policies and political economy,1
+flagging,1
+forensic accounting education,1
+forensic analytics,1
+forensic techniques,1
+forensics,1
+forgetting,1
+foundation (evidence,1
+fractional differential equations solutions,1
+framing (construction,1
+fraud artificial intelligence,1
+fraud classification,1
+fraud data source,1
+fraud detection (fd,1
+fraud detection and prevention,1
+fraud detection review,1
+fraud detection systems,1
+fraud detections,1
+fraud diamond,1
+fraud financial data,1
+fraud investigation,1
+fraud prediction,1
+fraud risk,1
+fraud scenarios,1
+fraud triangle,1
+fraud triangle theory,1
+fraudulent,1
+fraudulent behavior types,1
+fraudulent company,1
+fraudulent financial transaction detection,1
+fraudulent firm,1
+fraudulent practices,1
+fraudulent reporting,1
+function (biology,1
+fusion ambiguity,1
+g2,1
+gan,1
+gas,1
+gaussian,1
+gaussian process,1
+gcn,1
+gdpr,1
+gem,1
+generalizability theory,1
+generalization,1
+generative ai,1
+genetic programming,1
+geolocation,1
+gnn,1
+goods and service tax (gst,1
+goods and services tax,1
+government owned enterprises,1
+government procurement,1
+government regulation,1
+graph based deep learning,1
+graph based fraud analysis,1
+graph contrastive learning,1
+graph convolutional networks,1
+graph embedding,1
+graph fraud detection,1
+graph metrics,1
+graph neural network(gnn,1
+graph neural networks (gnn,1
+graphical user interface,1
+green computing,1
+green energy,1
+green finance,1
+green investments,1
+green technology,1
+greenwashing,1
+grey wolf optimizer,1
+gross income,1
+gst,1
+gst fraud,1
+gwo svm hybrid optimisation,1
+hacker,1
+hadoop,1
+hash function,1
+head (geology,1
+health care insurance,1
+high cardinality attributes,1
+hiv,1
+hospital claims,1
+hospitality and tourism education,1
+hospitality industry,1
+hotel industry,1
+human behavior,1
+human–ai complementarity,1
+hunter model,1
+hybrid cryptography,1
+hybrid intelligence accounting,1
+hybrid learning,1
+hybrid neural network,1
+hyperledger fabric,1
+identify theft,1
+imbalanced,1
+imbalanced datasets,1
+imbalanced ensemble learning,1
+imbalanced learning,1
+income tax,1
+income tax fraud,1
+income tax fraud detection,1
+incremental learning,1
+index (typography,1
+india,1
+indirect tax,1
+indirect taxation system,1
+indonesian narratives,1
+information asym metry,1
+information asymmetry,1
+information privacy,1
+information retrieval,1
+information security,1
+information system,1
+information systems audit,1
+information technology,1
+information transparency,1
+inherent risk,1
+innovation,1
+innovation policy and r&d,1
+innovative fraud indicators,1
+input tax credit,1
+insert,1
+insert introduction,1
+insolvency risk,1
+insurance,1
+insurance fraud,1
+integrated fraud monitoring systems,1
+integrity,1
+intelligence,1
+intelligent decision support,1
+intelligent logistics,1
+intelligent systems and networks,1
+intelligent tax administration,1
+intention auditor,1
+interbank transfers,1
+internal auditing,1
+internal controls,1
+internal fraud,1
+internal model,1
+internet of things (iot,1
+internet related technologies,1
+interoperability,1
+interpretability analysis,1
+interpretable artificial intelligence,1
+interpretation (philosophy,1
+investigative audit,1
+investment decisions,1
+investor confidence,1
+invoice data,1
+invoice fraud analysis,1
+iot and edge fog computing,1
+islam,1
+islamic finance and banking studies,1
+isolation forest (iforest,1
+italy,1
+j48,1
+k means,1
+k means clustering,1
+kernel (algebra,1
+kernel density estimation,1
+kernel method,1
+knn,1
+knowledge base system,1
+knowledge management,1
+kyb automation,1
+l86,1
+labeled data,1
+language model,1
+large language model,1
+large language models,1
+large language models (llms,1
+laser,1
+latent class model,1
+latent dirichlet allocation,1
+latent dirichlet allocation (lda,1
+latent semantic features,1
+leaps,1
+learning effect,1
+learning styles,1
+ledgerguard transgnn,1
+legal and ethical considerations,1
+legal and policy issues,1
+legal education and practice innovations,1
+library science,1
+light gbm,1
+lightgbm model,1
+linguistics,1
+listed companies,1
+literature outlook,1
+loan enterprises,1
+local interpretable model agnostic explanation,1
+logistic algorithm and multinominal niave bais algorithm,1
+long context model,1
+long short term memory and multilayer perceptron hybrid model,1
+m score,1
+machine learning analytics,1
+machine learning approaches,1
+machine learning based anomaly detection,1
+machine learning fraud model,1
+machine learning in healthcare,1
+machine learning method,1
+machine learning models,1
+machine learning techniques,1
+macroscopic quantum phenomena,1
+malicious software,1
+malware detection,1
+mamba,1
+management,1
+management techniques,1
+manipulatio006e,1
+manta ray foraging optimization,1
+margin (machine learning,1
+marine safety,1
+market dynamics and volatility,1
+market value,1
+martial law,1
+material misstatement risk assessment,1
+maturity model,1
+mean ratio analysis,1
+measure (data warehouse,1
+mediation,1
+mediation analysis,1
+medical informatics,1
+metaheuristic optimization algorithms research,1
+metamask,1
+metaverse,1
+methods,1
+methods comparison,1
+metric (unit,1
+mid sized enterprises,1
+minification,1
+misinformation and its impacts,1
+missing value imputation,1
+ml,1
+mobile banking,1
+mobile payment,1
+modality aware attention,1
+model agnostic explanations,1
+model evaluation metrics,1
+model governance,1
+modern technologies,1
+modular neural network,1
+mse,1
+multi branch neural network,1
+multi class imbalanced,1
+multi factor authentication,1
+multi headed attention,1
+multi layer perceptron,1
+multi level feed forward network,1
+multi relational graphs,1
+multi task learning,1
+multimodal large language models,1
+multimodal learning,1
+naive bayes classifier,1
+natural language processing (nlp,1
+nbfc governance,1
+negative selection algorithm,1
+neighbourhood (mathematics,1
+neural network committee,1
+neural network control systems,1
+neural networks and applications,1
+neutral network,1
+news coverage,1
+nn,1
+node analysis,1
+node classification,1
+noisy label,1
+normalization (sociology,1
+notary offices,1
+occupational and professional licensing regulation,1
+offset (computer science,1
+online banking,1
+online banking accounts,1
+online cash registers,1
+online financial transaction fraud,1
+online transaction,1
+open framework,1
+open innovation,1
+operational auditing,1
+operationalization,1
+optimal,1
+optimization,1
+orchestration,1
+organizational and employee performance,1
+outcome (game theory,1
+oversampling techniques,1
+pace,1
+palestine,1
+panel data,1
+parallelism technaiues,1
+partial least squares modelling,1
+particle swarm optimization,1
+path reasoning,1
+payment by results,1
+payment card fraud,1
+payment gateway,1
+payroll,1
+payroll tax,1
+peer effects,1
+perceived benefits,1
+perceived ease of use,1
+perception,1
+performance evaluation,1
+performance indicator,1
+permissioned blockchain,1
+personal income tax,1
+personality traits,1
+philosophy,1
+phishing,1
+phishing detection,1
+pls,1
+political influence and corporate strategies,1
+politics,1
+pollution,1
+pon,1
+ponzi schemes,1
+population,1
+positive and unlabeled learning,1
+power bi,1
+practical byzantine fault tolerance,1
+pre processing,1
+prediction of financial statements accuracy,1
+predictive model,1
+predictive models,1
+predictive policing,1
+predictive power,1
+preprocessing,1
+prioritization,1
+privacy,1
+privacy preserving federated learning,1
+privacy preserving fraud detection,1
+privacy preserving machine learning,1
+private universities,1
+proactive analytics,1
+proactive law,1
+proactive risk management,1
+problem representation,1
+problem statement,1
+procurement fraud detection,1
+professional expertise,1
+professional judgment,1
+professional training,1
+profiling (computer programming,1
+profit (economics,1
+profitability index,1
+project based organization,1
+prompt engineering,1
+prospective,1
+protocol (science,1
+pso xgboost,1
+pso. ml,1
+public administration,1
+public company,1
+public disclosure,1
+public economics,1
+public expenditure,1
+public finance,1
+public policy,1
+public relations,1
+public sector analytics,1
+public sector auditing,1
+public service,1
+public services sector,1
+purchasing,1
+python (programming language,1
+q55,1
+qualitative research,1
+quality (philosophy,1
+quantitative modelling,1
+quantum machine learning,1
+qubit,1
+random forest(rf,1
+random undersampling boosting (rusboost,1
+random walk,1
+random walker algorithm,1
+randomized search cv,1
+randomness,1
+ratio aware attention,1
+raw financial variables,1
+real earning management,1
+real time system,1
+realm,1
+reasoning model,1
+recidivism,1
+recommender system,1
+recurrent neural network (rnn,1
+recurrent neural networks,1
+recurrent neural networks (rnns,1
+redundancy (engineering,1
+regression,1
+regtech,1
+regularization (linguistics,1
+regulation,1
+regulatory enforcement,1
+regulatory failure,1
+regulatory frameworks,1
+reliability (semiconductor,1
+rendering (computer graphics,1
+renewable energy subsidy,1
+representation (politics,1
+reputation,1
+resampling techniques,1
+research trends,1
+residual network,1
+resource management,1
+retrospective,1
+revenue integrity,1
+review,1
+rfc,1
+rgcn,1
+risk analysis (engineering,1
+risk patterns,1
+robot process automation,1
+roc auc,1
+rough set theory(rst,1
+round numbers,1
+rpys,1
+rulefit,1
+rusboost,1
+russian fiscal data,1
+s lime,1
+safeguard,1
+safeguarding,1
+sais,1
+salience gates,1
+same same different,1
+same samesame,1
+saudi arabia,1
+scalable algorithms,1
+scale (ratio,1
+scheduling (production processes,1
+schema (genetic algorithms,1
+scheme (mathematics,1
+scopus,1
+scrutiny,1
+secure transactions,1
+security analysis,1
+selection (genetic algorithm,1
+sem,1
+semi gnn,1
+semi open innovation,1
+semi supervised algorithms,1
+sensitivity (control systems,1
+sensor fusion,1
+sequence (biology,1
+sequence learning,1
+sequence transformer,1
+set (abstract data type,1
+sexual risk,1
+shap explainability,1
+shape aware mesh normal filtering,1
+shapley additive explanations,1
+shapley additive explanations (shap,1
+sharia,1
+sharing economy and platforms,1
+shell companies,1
+shock (circulatory,1
+siamese neural network,1
+situational ethics,1
+slnr,1
+slr,1
+smart accounting,1
+smart card,1
+smart cities and technologies,1
+smart contracts,1
+smart finance,1
+smart government,1
+smart literature review,1
+smart tax management systems,1
+smote sampling,1
+snowball sampling,1
+social network analysis,1
+social–technical system,1
+soft voting ensemble,1
+softmax function,1
+software,1
+software development,1
+sophistication,1
+spark (programming language,1
+spectral clustering,1
+spiking neural network,1
+spiking neural networks,1
+split neural networks,1
+stacking classifier,1
+stakeholder communication,1
+state (computer science,1
+state income tax,1
+statistical analysis,1
+statistical approaches,1
+statistical classification,1
+statistical learning,1
+statistical model,1
+statute,1
+statutory law,1
+stock exchange market,1
+streaming analytics,1
+streaming data,1
+streaming data processing,1
+strengths and weaknesses,1
+structural equation modeling,1
+structured data,1
+subject (documents,1
+subsidy,1
+suite,1
+supervised learning algorithms,1
+supervised machine learning models,1
+supplier customer relationship,1
+supply chain audit,1
+supply chain management,1
+supply chain network,1
+supply chain relationship,1
+sustainable finance,1
+sustainable growth rate,1
+sustainable investments,1
+sustainable value,1
+swarm behaviour,1
+synthetic dataset,1
+synthetic minority oversampling technique (smote,1
+synthetic tax data,1
+system dynamics,1
+systematic literature review taxation,1
+systemic functional linguistics theory,1
+systems architecture,1
+tax administration,1
+tax advisory,1
+tax basis,1
+tax collection,1
+tax compliance analytics,1
+tax data,1
+tax enforcement,1
+tax fraud dataset,1
+tax fraud detection techniques,1
+tax frauds,1
+tax reform,1
+tax system,1
+taxonomy,1
+teaching method,1
+techniques,1
+technology acceptance model (tam,1
+technology adoption,1
+technology readiness,1
+telegram,1
+temporal characteristics,1
+temporal convolutional networks,1
+temporal–spatial patterns,1
+terrorist financing,1
+text analysis,1
+text analytic framework,1
+text analytics,1
+text and document classification technologies,1
+text classification,1
+textual data,1
+textual emotional feature,1
+textual topic indicator,1
+theoretical consistency,1
+thical considerations,1
+threshold calibration,1
+thresholding,1
+time aware lstm,1
+time series,1
+time series analysis,1
+time series classification,1
+time series processing,1
+tokyo stock exchange listed companies,1
+topic model,1
+traffic control,1
+training set,1
+transaction classification,1
+transaction cost,1
+transaction fraud,1
+transactions,1
+transfer (computing,1
+transfer of learning,1
+transformer model,1
+transparent institution,1
+tree based algorithms,1
+triple entry accounting,1
+trust aware graph attention network,1
+two layer knowledge graph,1
+ukrainian,1
+ukrainian legal and forensic studies,1
+unemployment,1
+unsupervised anomaly detection,1
+unsupervised machine learning,1
+upi fraud detection,1
+us gaap,1
+utaut,1
+value added tax,1
+value focused thinking,1
+varying class imbalance,1
+virtual economy,1
+vishing,1
+visual analytics,1
+von mises distribution,1
+vulnerability assessment models,1
+weka,1
+wirecard,1
+woa,1
+z score,1
+z33,1
+zero trust,1

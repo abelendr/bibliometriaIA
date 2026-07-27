@@ -1,0 +1,27 @@
+column,description
+record_id,Identificador estable interno.
+cohort,Cohorte de cobertura Scopus/OpenAlex.
+title,Título bibliográfico para trazabilidad.
+abstract,Campo deliberadamente vacío; el texto no se redistribuye.
+doi,DOI normalizado cuando está disponible.
+year,Año de publicación.
+source,Fuente o revista.
+document_type,Tipo documental normalizado.
+keywords,Palabras clave usadas en análisis de coocurrencia.
+countries,Países de afiliación normalizados.
+country_codes,Códigos de países de afiliación separados por punto y coma.
+citations_scopus,Citas Scopus al corte.
+citations_openalex,"Citas OpenAlex, mantenidas separadas."
+methods,Métodos de IA asignados por el codebook congelado.
+applications,Aplicaciones forenses asignadas por el codebook congelado.
+accounting_themes,Temas contables derivados antes de retirar los abstracts.
+is_latin_affiliation,Indica afiliación institucional latinoamericana.
+is_oecd_affiliation,Indica afiliación OCDE.
+is_g7_affiliation,Indica afiliación G7.
+is_latin_context,Indica contexto de estudio latinoamericano.
+is_international,Indica afiliaciones en más de un país.
+missing_affiliation_geography,Indica geografía de afiliación faltante.
+has_abstract,Cobertura del resumen en la fuente privada de análisis.
+has_keywords,Cobertura de palabras clave.
+authors_count,Número de autores recuperados.
+full_authorship_available,Indica autoría completa disponible.

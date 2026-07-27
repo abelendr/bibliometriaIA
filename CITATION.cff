@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the associated article."
+title: "Inteligencia Artificial en Auditoría Forense: paquete reproducible"
+type: dataset
+authors:
+  - family-names: "Delgado Rojas"
+    given-names: "Ana Belén"
+    orcid: "https://orcid.org/0009-0006-5755-5818"
+  - family-names: "Baño Hifóng"
+    given-names: "María Mercedes"
+    orcid: "https://orcid.org/0000-0003-2904-3090"
+repository-code: "https://github.com/abelendr/bibliometriaIA"
+date-released: 2026-07-26
+license: CC-BY-4.0

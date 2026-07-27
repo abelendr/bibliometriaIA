@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "seed": 20260723,
+  "total_records": 40,
+  "probability_records": 30,
+  "targeted_challenge_records": 10,
+  "probability_records_per_stratum": 10,
+  "excluded_prior_or_calibration_records": 31,
+  "sampling_frame_records": 473,
+  "stratum_frame_sizes": {
+    "common_application": 203,
+    "specialized_multilabel": 232,
+    "residual_low_evidence": 38
+  },
+  "acceptance_thresholds": {
+    "micro_f1": 0.8,
+    "mean_jaccard": 0.7,
+    "primary_scope": "weighted_probability_sample"
+  },
+  "rules_frozen_before_review": true,
+  "manual_overlay_on_main_counts": false,
+  "completed_records": 40,
+  "confidence_counts": {
+    "high": 39,
+    "medium": 1,
+    "low": 0
+  },
+  "metrics": {
+    "probability_sample_unweighted": {
+      "methods": {
+        "records": 30,
+        "weighted": false,
+        "true_positive_labels": 50.0,
+        "false_positive_labels": 8.0,
+        "false_negative_labels": 13.0,
+        "micro_precision": 0.8621,
+        "micro_recall": 0.7937,
+        "micro_f1": 0.8264,
+        "exact_match_n": 17.0,
+        "exact_match_pct": 56.7,
+        "mean_jaccard": 0.7811
+      },
+      "applications": {
+        "records": 30,
+        "weighted": false,
+        "true_positive_labels": 58.0,
+        "false_positive_labels": 4.0,
+        "false_negative_labels": 6.0,
+        "micro_precision": 0.9355,
+        "micro_recall": 0.9062,
+        "micro_f1": 0.9206,
+        "exact_match_n": 21.0,
+        "exact_match_pct": 70.0,
+        "mean_jaccard": 0.8644
+      }
+    },
+    "probability_sample_weighted": {
+      "methods": {
+        "records": 30,
+        "weighted": true,
+        "true_positive_labels": 924.5,
+        "false_positive_labels": 160.4,
+        "false_negative_labels": 223.1,
+        "micro_precision": 0.8522,
+        "micro_recall": 0.8056,
+        "micro_f1": 0.8282,
+        "exact_match_n": 211.1,
+        "exact_match_pct": 44.6,
+        "mean_jaccard": 0.7358
+      },
+      "applications": {
+        "records": 30,
+        "weighted": true,
+        "true_positive_labels": 969.4,
+        "false_positive_labels": 54.0,
+        "false_negative_labels": 75.2,
+        "micro_precision": 0.9472,
+        "micro_recall": 0.928,
+        "micro_f1": 0.9375,
+        "exact_match_n": 347.6,
+        "exact_match_pct": 73.5,
+        "mean_jaccard": 0.8846
+      }
+    },
+    "targeted_challenge_sample": {
+      "methods": {
+        "records": 10,
+        "weighted": false,
+        "true_positive_labels": 28.0,
+        "false_positive_labels": 2.0,
+        "false_negative_labels": 1.0,
+        "micro_precision": 0.9333,
+        "micro_recall": 0.9655,
+        "micro_f1": 0.9492,
+        "exact_match_n": 7.0,
+        "exact_match_pct": 70.0,
+        "mean_jaccard": 0.8917
+      },
+      "applications": {
+        "records": 10,
+        "weighted": false,
+        "true_positive_labels": 21.0,
+        "false_positive_labels": 3.0,
+        "false_negative_labels": 2.0,
+        "micro_precision": 0.875,
+        "micro_recall": 0.913,
+        "micro_f1": 0.8936,
+        "exact_match_n": 6.0,
+        "exact_match_pct": 60.0,
+        "mean_jaccard": 0.8417
+      }
+    },
+    "acceptance_met": true
+  }
+}

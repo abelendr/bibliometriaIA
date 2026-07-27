@@ -1,0 +1,5 @@
+through_query_index,through_query_name,scopus_records_confirmed_present_in_openalex,independently_retrieved_records,retrieval_recall_pct
+1,forensic_core,467,35,7.49
+2,fraud_accounting_context,467,302,64.67
+3,controlled_domain_extension,467,330,70.66
+4,iberian_language_extension,467,330,70.66
